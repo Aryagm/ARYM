@@ -2,7 +2,7 @@
 
 ## Text
 
-[Measured text frontier](text.png) · [Benchmark details](../benchmarks/README.md#text-protocol)
+[Measured text frontier](../benchmarks/text-sweep/wide/extended/ARYM-pareto.png) · [Benchmark details](../benchmarks/text-sweep) · [Earlier chart](text.png)
 
 The three-number experiment represents an archive as exact decimals. The compressor keeps the compact binary form.
 
@@ -16,7 +16,7 @@ A prediction model assigns probabilities to the next symbol. The arithmetic codi
 
 ## Images
 
-[Measured image frontier](images.png) · [Benchmark details](../benchmarks/README.md#image-rerun)
+[Measured image frontier](../benchmarks/image-sweep/ARYM-image-pareto.png) · [Benchmark details](../benchmarks/image-sweep) · [Earlier chart](images.png)
 
 The example shows the first step of the reversible color transform. ARYM rANS also subtracts half the red difference from the blue difference with integer rounding and byte wrapping.
 

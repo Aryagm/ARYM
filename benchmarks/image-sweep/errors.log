@@ -1,0 +1,3 @@
+1 WebP6 screenshot_web10 (['cwebp', '-quiet', '-lossless', '-mt', '-m', '6', '-q', '50', 'rc1/full/data/screenshot_web10.ppm', '-o', 'TMP/a.bin'], 1)
+1 WebP0 screenshot_web10 (['cwebp', '-quiet', '-lossless', '-mt', '-m', '0', '-q', '50', 'rc1/full/data/screenshot_web10.ppm', '-o', 'TMP/a.bin'], 1)
+1 WebP1 screenshot_web10 (['cwebp', '-quiet', '-lossless', '-mt', '-m', '1', '-q', '50', 'rc1/full/data/screenshot_web10.ppm', '-o', 'TMP/a.bin'], 1)

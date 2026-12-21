@@ -16,3 +16,7 @@ Ppmd8Dec.c, Ppmd8.c, Ppmd.h and calibrate.h in third_party/ppmd.
 The bundled PPMd component retains its separate upstream terms.
 
 The build links against the system zlib. No benchmark corpus is bundled.
+
+The benchmarked text codec and the ARYM Quick image codec link against libbsc by
+Ilya Grebnov (https://github.com/IlyaGrebnov/libbsc), distributed under the
+Apache License, Version 2.0. CMake downloads it at build time. It is not bundled.

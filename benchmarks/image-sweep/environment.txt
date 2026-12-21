@@ -1,0 +1,12 @@
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+Apple M4 Max
+Now drawing from 'AC Power'
+8213bd228ad25343e0e381e4782175532fbe130e
+1.6.0
+libsharpyuv: 0.4.2
+ffmpeg version 8.0.1 Copyright (c) 2000-2025 the FFmpeg developers
+Version: ImageMagick 7.1.2-12 Q16-HDRI aarch64 23490 https://imagemagick.org
+00be38092ade2ab5163b65f7f6523d46c7bca147007f559adbb02c0afc236b7d  pro.zip
+56cadae0864eadb1048eddddf38d05888f14b80cd9c0867d7c3422a26a5b9677  qoi.html

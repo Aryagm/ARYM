@@ -1,5 +1,7 @@
 # Benchmark record
 
+The current results live in [text-sweep](text-sweep) and [image-sweep](image-sweep). The rest of this page covers earlier experiments.
+
 ## Verify before interpreting
 
 Run from the repository root with Python 3.9+.

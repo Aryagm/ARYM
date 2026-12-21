@@ -39,4 +39,4 @@ export OMP_NUM_THREADS=4 OMP_THREAD_LIMIT=4
 cmp input.txt restored.txt
 ```
 
-Use trusted inputs and the same experimental decoder. The frozen source includes modified PPMd under its [upstream license](pgtest/frozen/ppmd/LICENSE). The root CMake targets implement earlier experiments.
+Use trusted inputs and the same experimental decoder. The frozen source includes modified PPMd under its [upstream license](pgtest/frozen/ppmd/LICENSE). The root CMake build also produces this codec as `arym-text`. Its archives matched the frozen binary on 117 files in both modes. The other root text target, `arym`, is an earlier experiment.

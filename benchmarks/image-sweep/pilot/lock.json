@@ -1,0 +1,128 @@
+[
+  {
+    "ARYM-quick": [
+      "quick/codec c @ #",
+      "quick/codec d @ #"
+    ],
+    "ARYM-fused": [
+      "fused/codec c @ #",
+      "fused/codec d @ #"
+    ],
+    "ARYM-fast": [
+      "fast/codec c @ #",
+      "fast/codec d @ #"
+    ],
+    "JXL013-e1": [
+      "jbuild/tools/cjxl @ # -d 0 -e 1 --num_threads=3",
+      "jbuild/tools/djxl @ # --num_threads=3"
+    ],
+    "JXL013-e2": [
+      "jbuild/tools/cjxl @ # -d 0 -e 2 --num_threads=3",
+      "jbuild/tools/djxl @ # --num_threads=3"
+    ],
+    "JXL013-e3": [
+      "jbuild/tools/cjxl @ # -d 0 -e 3 --num_threads=3",
+      "jbuild/tools/djxl @ # --num_threads=3"
+    ],
+    "JXL013-e4": [
+      "jbuild/tools/cjxl @ # -d 0 -e 4 --num_threads=3",
+      "jbuild/tools/djxl @ # --num_threads=3"
+    ],
+    "JXL013-e5": [
+      "jbuild/tools/cjxl @ # -d 0 -e 5 --num_threads=3",
+      "jbuild/tools/djxl @ # --num_threads=3"
+    ],
+    "JXL013-e7": [
+      "jbuild/tools/cjxl @ # -d 0 -e 7 --num_threads=3",
+      "jbuild/tools/djxl @ # --num_threads=3"
+    ],
+    "WebP6": [
+      "cwebp -quiet -lossless -mt -m 6 -q 50 @ -o #",
+      "dwebp -quiet -mt @ -ppm -o #"
+    ],
+    "WebP0": [
+      "cwebp -quiet -lossless -mt -m 0 -q 50 @ -o #",
+      "dwebp -quiet -mt @ -ppm -o #"
+    ],
+    "WebP1": [
+      "cwebp -quiet -lossless -mt -m 1 -q 50 @ -o #",
+      "dwebp -quiet -mt @ -ppm -o #"
+    ],
+    "PNG10": [
+      "magick @ -strip -depth 8 -quality 10 PNG24:#",
+      "magick @ -strip -depth 8 ppm:#"
+    ],
+    "qoi": [
+      "baselines/bin/qoi_cli encode @ #",
+      "baselines/bin/qoi_cli decode @ #"
+    ],
+    "qoir": [
+      "baselines/bin/qoir_cli encode @ #",
+      "baselines/bin/qoir_cli decode @ #"
+    ],
+    "charls_jpegls_hp1": [
+      "baselines/bin/charls_cli encode @ # hp1",
+      "baselines/bin/charls_cli decode @ #"
+    ],
+    "charls_jpegls_hp2": [
+      "baselines/bin/charls_cli encode @ # hp2",
+      "baselines/bin/charls_cli decode @ #"
+    ],
+    "charls_jpegls_hp3": [
+      "baselines/bin/charls_cli encode @ # hp3",
+      "baselines/bin/charls_cli decode @ #"
+    ],
+    "zpng": [
+      "extra/bin/zpng_cli encode @ #",
+      "extra/bin/zpng_cli decode @ #"
+    ],
+    "flz_med_zstd1": [
+      "extra/bin/flz_cli encode @ # med zstd 1",
+      "extra/bin/flz_cli decode @ #"
+    ],
+    "flz_sub_zstd1": [
+      "extra/bin/flz_cli encode @ # sub zstd 1",
+      "extra/bin/flz_cli decode @ #"
+    ],
+    "flz_med_lz4": [
+      "extra/bin/flz_cli encode @ # med lz4 0",
+      "extra/bin/flz_cli decode @ #"
+    ],
+    "fpng": [
+      "extra/bin/fpng_cli encode @ #",
+      "extra/bin/fpng_cli decode @ #"
+    ],
+    "fpnge": [
+      "baselines/bin/fpnge_cli encode @ #",
+      "baselines/bin/fpnge_cli decode @ #"
+    ],
+    "HTJ2K": [
+      "ojph_compress -i @ -o # -reversible true",
+      "ojph_expand -i @ -o #"
+    ],
+    "FFV1": [
+      "ffmpeg -v error -threads 1 -i @ -pix_fmt bgr0 -c:v ffv1 -level 3 -threads 3 -f matroska #",
+      "ffmpeg -v error -threads 3 -i @ -threads 1 -c:v ppm -f image2pipe #"
+    ]
+  },
+  {
+    "quick/codec": "ab69808a351d107ed2b1cf955fde9907a688c923437c8e107e755ec8bc514566",
+    "fused/codec": "15179ba98f74e8b32a9cbd9bbf509f2a1e5590d9f31b34c61a730462d6da9129",
+    "fast/codec": "00620d3c5df35219dbe73229886ccf6f4ce9693d38ecaa40862e9deb191cdb33",
+    "jbuild/tools/cjxl": "2fb270c16a41cd907864bca225228cb2194e7fc42ca978ba0f228b0da833aa73",
+    "jbuild/tools/djxl": "9d1caf994489cd8393fa00018916cace23f7db3619002790ee29e85e291e6e9d",
+    "cwebp": "beed71767112f3374e2178b75384fac6e0d448932ea11b5cafda2793ecfb2eaf",
+    "dwebp": "07016dafb3147d0bd418db833c41e2c52bc72f5892d33a26d572ee0e56bf7dd5",
+    "magick": "02220644dd58bfd1aad32a9c595fa29dad98cd650fac26e40ea9a1d22e7fce13",
+    "baselines/bin/qoi_cli": "4fe59ff67ac2ffb272d4c6f681730aad8e1be92c5da35d73d764d9b86960927d",
+    "baselines/bin/qoir_cli": "650bfb68417a42685e82606e7f22c341cc16560f33a310ba146488d72ee56293",
+    "baselines/bin/charls_cli": "715df19b07fe788e3451bc2f03e4c20e0e1cc6683dc6307fa9461a5934e0f024",
+    "extra/bin/zpng_cli": "719e5783bb6486cdbfc2083bd1cb07f2ae410b2cd52df6b9e1e651f8f5e3c45e",
+    "extra/bin/flz_cli": "6ed9e378592e9105825bb369288ff05bcdd88d5c64c7642e3e68c7777e5cb747",
+    "extra/bin/fpng_cli": "7f81bda8050026dd56113ffb94dbbd3c8ecd3295ab11c841bde57750809ed980",
+    "baselines/bin/fpnge_cli": "25fd615469d3cf27d2898a33ea54b79f455bd538187f26f0fa75097cdd03d1be",
+    "ojph_compress": "544a2cca9a5fb411de5e535fe11a88aa08bd0cd2abf907c0c44df9671355d801",
+    "ojph_expand": "d8677d31c1eb405388d7bc4c66a5320e9602c0afaa6c4de765f9398de27f934f",
+    "ffmpeg": "7774aa93d261a663a7c246bbac15d835265ed1e143ac5cb050e1c7707721a13f"
+  }
+]

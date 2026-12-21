@@ -1,0 +1,1 @@
+ARYM-fast ARYM-fused ARYM-quick JXL013-e1 JXL013-e2 JXL013-e3 JXL013-e4 JXL013-e5 JXL013-e7 charls_jpegls_hp1 flz_med_zstd1 fpnge zpng
