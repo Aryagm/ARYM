@@ -1,0 +1,54 @@
+{
+  "Dense": [
+    "refine dense",
+    "refine d"
+  ],
+  "Shared": [
+    "refine shared",
+    "refine d"
+  ],
+  "Turbo": [
+    "refine turbo",
+    "refine d"
+  ],
+  "Zstd3": [
+    "zstd -q --single-thread -3 -c",
+    "zstd -qd -c"
+  ],
+  "Zstd19": [
+    "zstd -q --single-thread -19 -c",
+    "zstd -qd -c"
+  ],
+  "Zstd3-T4": [
+    "zstd -q -T4 -3 -c",
+    "zstd -qd -c"
+  ],
+  "LZ4": [
+    "lz4 -q -T1 -1 -c",
+    "lz4 -q -d -c"
+  ],
+  "gzip9": [
+    "gzip -n -9 -c",
+    "gzip -d -c"
+  ],
+  "bzip2-9": [
+    "bzip2 -9 -c",
+    "bzip2 -d -c"
+  ],
+  "XZ6": [
+    "xz -T1 -6 -c",
+    "xz -T1 -dc"
+  ],
+  "Brotli11": [
+    "brotli -q 11 -c",
+    "brotli -d -c"
+  ],
+  "PPMd6": [
+    "ppm c",
+    "ppm d"
+  ],
+  "ZPAQ5": [
+    "zstream c",
+    "zstream d"
+  ]
+}

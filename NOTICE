@@ -1,0 +1,18 @@
+ARYM
+Copyright 2026 Arya Manjaramkar
+
+The original ARYM code is distributed under the Apache License, Version 2.0.
+This repository contains a modified PPMd implementation in third_party/ppmd,
+sourced from PyPPMd 1.3.3 (https://pypi.org/project/pyppmd/1.3.3/).
+Its upstream LGPL 2.1 license and third-party notices are reproduced there.
+Individual files also include public-domain notices. Credits include Dmitry
+Shkarin (PPMd), Igor Pavlov (7-Zip), Dmitry Subbotin (range coding) and
+the PyPPMd contributors. The upstream notices describe the full distribution.
+Only PPMd-related sources are included here.
+
+ARYM modifications (2026) add probability calibration, selectable update
+parameters, buffer coding and per-worker predictor state. See Ppmd8Enc.c,
+Ppmd8Dec.c, Ppmd8.c, Ppmd.h and calibrate.h in third_party/ppmd.
+The bundled PPMd component retains its separate upstream terms.
+
+The build links against the system zlib. No benchmark corpus is bundled.

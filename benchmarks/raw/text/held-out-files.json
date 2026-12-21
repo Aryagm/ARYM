@@ -1,0 +1,86 @@
+{
+  "publish/data/canterbury/asyoulik.txt": {
+    "size": 125179,
+    "sha": "eaa3526fe53859f34ecdf255712f9ecf0b2c903451d4755b2edaa2e2599cb0fc",
+    "groups": [
+      "Canterbury"
+    ]
+  },
+  "publish/data/canterbury/cp.html": {
+    "size": 24603,
+    "sha": "e0cd21cef5b6c4069461e949be100080c3ce887de6f1dd8626c480528efaaf61",
+    "groups": [
+      "Canterbury"
+    ]
+  },
+  "publish/data/canterbury/fields.c": {
+    "size": 11150,
+    "sha": "85d73e354cc50cec76cb5a50537cf8dc035f8cbb8480f9e1cbe2f7d6c23393c7",
+    "groups": [
+      "Canterbury"
+    ]
+  },
+  "publish/data/canterbury/grammar.lsp": {
+    "size": 3721,
+    "sha": "1b0805dfc0ae706b35aac2bb4e15f02485efd24dda5dbd29de7b2f84d1a88c15",
+    "groups": [
+      "Canterbury"
+    ]
+  },
+  "publish/data/canterbury/kennedy.xls": {
+    "size": 1029744,
+    "sha": "9af47239ca29dfe20e633f80bbbb9a4cc9783d0803d7b2b5626f42e4c3790420",
+    "groups": [
+      "Canterbury"
+    ]
+  },
+  "publish/data/canterbury/lcet10.txt": {
+    "size": 426754,
+    "sha": "5314ba1dbb03f471df88bec6cd120a938ef60d0fd3511c5c1dce61bf7463245f",
+    "groups": [
+      "Canterbury"
+    ]
+  },
+  "publish/data/canterbury/plrabn12.txt": {
+    "size": 481861,
+    "sha": "07e2e0b461af78c7c647cb53dab39de560198e16f799b4516eccf0fbd69f764c",
+    "groups": [
+      "Canterbury"
+    ]
+  },
+  "publish/data/canterbury/sum": {
+    "size": 38240,
+    "sha": "ee5733cd76ecc2f9d8ff156adc3c02a7a851051dcf43a2d56ff4ee4ff606bdb3",
+    "groups": [
+      "Canterbury"
+    ]
+  },
+  "publish/data/canterbury/xargs.1": {
+    "size": 4227,
+    "sha": "c58aeb5d2d1e12751d47e7412b45784405fc30a5671b03d480fa05776e183619",
+    "groups": [
+      "Canterbury"
+    ]
+  },
+  "publish/data/large/bible.txt": {
+    "size": 4047392,
+    "sha": "4e0a7e8dff7d9c82dbded57305c0ca3cdd3c4ca014db27121782fe9710f4723f",
+    "groups": [
+      "Bible"
+    ]
+  },
+  "publish/data/twitter.json": {
+    "size": 631514,
+    "sha": "a08b769f32b95f426cbc3abafcec65c1a19d3eb544d4ddf320eae142c99efc5d",
+    "groups": [
+      "TwitterJSON"
+    ]
+  },
+  "publish/data/enwik8": {
+    "size": 100000000,
+    "sha": "2b49720ec4d78c3c9fabaee6e4179a5e997302b3a70029f30f2d582218c024a8",
+    "groups": [
+      "enwik8"
+    ]
+  }
+}

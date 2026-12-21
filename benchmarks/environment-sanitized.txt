@@ -1,0 +1,25 @@
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+Sun Dec 20 22:46:43 UTC 2026
+machdep.cpu.brand_string: Apple M4 Max
+hw.ncpu: 14
+hw.memsize: 38654705664
+Now drawing from 'AC Power'
+17:46  up 30 mins, 2 users, load averages: 3.79 5.06 7.22
+*** Zstandard CLI (64-bit) v1.5.7, by Yann Collet ***
+*** lz4 v1.10.0 64-bit multithread, by Yann Collet ***
+xz (XZ Utils) 5.8.4
+liblzma 5.8.4
+Apple gzip 487.0.1
+brotli 1.2.1
+bzip2, a block-sorting file compressor.  Version 1.0.8, 13-Jul-2019.
+1dd338a7fb5a135f68c50f74180cac75994291034de1676d913cb7cb0c7ae75d  bin/ppm
+68e27d0a8965987c0f22bbb2880cb8e33e5ae4c353704a411d568bdb5d08b619  bin/refine
+1b01ded30b881e6868d82b562c1e54d825fb0c35d8338937c91cef8322bf31bc  bin/zstream
+9af5160e41fad1daebe6d9a6afe2cedd06190627fb68ecab5b5244da2f373649  gzip
+2f4914fe7d39269b0baf8ea3b4e3045c7496b9a607a0903605cd28275d608ba6  xz
+ff1c3ef8df5ce0fab17d906a8f34fe2746acf352c4edfbf6661367bfd800e650  brotli
+d79315822365de1560e1d9ab7862a50d6875ccdfa377fa1635bc14665909dbe2  bzip2
+b7dccdc84a76f0359c26c67393a6d50b4b073f8bf85078dca7ccf877502b00e5  lz4
+aff8169fb421bb925fb16c44a7e0143fa2c7a941dc45cce76b15062a2ce54917  zstd

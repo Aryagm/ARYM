@@ -1,0 +1,2 @@
+benchmarks/raw/** -text
+*.png binary

@@ -1,0 +1,4 @@
+mode	bytes_per_block	jobs	archive	encode_s	decode_s
+fast	1048576	6	1378810	0.6631	0.7013
+compact	1048576	6	1336093	0.8838	0.9034
+dense	1048576	6	1327061	1.2288	1.086
