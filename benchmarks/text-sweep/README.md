@@ -1,6 +1,6 @@
 # Lossless text sweep
 
-[Full plot](wide/extended/ARYM-pareto-full.png) · [Aggregate CSV](wide/extended/aggregate.csv) · [Per-collection scores](wide/extended/scores.csv) · [Frozen source](pgtest/frozen)
+[Full plot](wide/extended/ARYM-pareto-full.png) · [Every collection](wide/extended/ARYM-collections.png) · [Aggregate CSV](wide/extended/aggregate.csv) · [Per-collection scores](wide/extended/scores.csv) · [Frozen source](pgtest/frozen)
 
 The main comparison includes two frozen ARYM modes and 71 external settings with results on all 15 collections. Each input is compressed separately. Within a collection, divide total input bytes by total archive bytes for ratio and decimal input MB by summed encode and decode seconds for throughput. Take geometric means across collections. A setting dominates another if it is at least as good on both axes and strictly better on one. Lines between points are visual guides. File I/O and CLI startup are timed, byte checks are outside timing. Apple M4 Max, up to four requested workers, no pinning.
 
@@ -21,9 +21,10 @@ cd benchmarks/text-sweep/wide
 python3 analyze.py
 python3 extend.py
 python3 extended/pareto.py
+python3 extended/bars.py
 ```
 
-The first stage uses the original summary JSON and expanded raw logs. The next adds six settings. The last writes the aggregate CSV and both plots. Original runners require the historical workspace, datasets and external executables. Installed paths are omitted from public manifests, so the original freeze file hash in lock.sha256 applies to the private manifest. Measurements are unchanged.
+The first stage uses the original summary JSON and expanded raw logs. The next adds six settings. `pareto.py` writes the aggregate CSV and both plots. `bars.py` compares Adaptive with the smallest external archive at equal or higher speed on each collection and PG-19. Original runners require the historical workspace, datasets and external executables. Installed paths are omitted from public manifests, so the original freeze file hash in lock.sha256 applies to the private manifest. Measurements are unchanged.
 
 ## Try the measured text build
 

@@ -58,12 +58,12 @@ for wide in (False,True):
    txt(u,v,'ARYM '+tag,24,purple,True,'middle')
    txt(u,v+26,'%.3f×  ·  %.2f MB/s'%(pts[n][1],pts[n][0]),19,purple,False,'middle')
  else:
-  lab('Kanzi9','Kanzi 9',0,-18,'start');lab('Kanzi7','Kanzi 7',0,59)
-  lab('BSC1','BSC 1',7,-22);lab('Kanzi6auto','Kanzi 6 auto',15,0,'start')
-  lab('Kanzi3','Kanzi 3',0,-20);lab('zstd4','Zstd 4',12,-14,'start');lab('lz41','LZ4',-5,-22,'end')
-  lab('brotli10','Brotli 10',36,9,'start');lab('gzip6','gzip 6',-12,20,'end')
+  lab('Kanzi9','Kanzi 9',0,-18,'start');lab('Kanzi8auto','Kanzi 8 auto',12,7,'start')
+  lab('BSC1','BSC 1',4,-14);lab('BSC0','BSC 0',12,-8,'start');lab('Kanzi6auto','Kanzi 6 auto',14,0,'start');lab('Kanzi4','Kanzi 4',14,0,'start')
+  lab('Kanzi3','Kanzi 3',10,-12,'start');lab('Kanzi2','Kanzi 2',10,-10,'start');lab('zstd1','Zstd 1',10,-10,'start');lab('zstd4','Zstd 4',12,-14,'start');lab('lz41','LZ4',0,-16,'start')
+  lab('brotli10','Brotli 10',-6,-15,'start');lab('gzip6','gzip 6',-12,20,'end')
   lab('lz49','LZ4 HC',0,30)
-  txt(297,235,'ARYM',21,purple,True,'middle')
+  txt(297,226,'ARYM',26,purple,True,'middle')
  s.append('</svg>')
  subprocess.run(['rsvg-convert','-o',str(p/(name+'.png'))],input=''.join(s).encode(),check=True)
 with open(p/'aggregate.csv','w') as out:

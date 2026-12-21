@@ -4,15 +4,24 @@
 
 [Measured text frontier](../benchmarks/text-sweep/wide/extended/ARYM-pareto.png) · [Benchmark details](../benchmarks/text-sweep) · [Earlier chart](text.png)
 
-The three-number experiment represents an archive as exact decimals. The compressor keeps the compact binary form.
+Compress Shakespeare, split the archive into thirds and write each part as an exact decimal. The decimals restore the book exactly but take 2.4 times the space of the binary archive.
 
-![Three numbers and their storage cost](numbers.png)
+![Three numbers and their storage cost](text/1-numbers.png)
 
-A prediction model assigns probabilities to the next symbol. The arithmetic coding example shows how a decoder uses those probabilities to recover letters.
+Compression comes from prediction. Likely letters cost fewer bits, and arithmetic coding turns those odds into a number.
 
-![Letter frequencies in Shakespeare](letters.png)
-![Decoding ABA with arithmetic coding](range.png)
-![How Dense, Shared and Turbo handle block boundaries](modes.png)
+![Letter frequencies in Shakespeare](text/2-letters.png)
+![Decoding ABA with arithmetic coding](text/3-range.png)
+
+ARYM first rewrites the text reversibly. The example is simplified.
+
+![Line breaks, capitals and common words are rewritten](text/4-rewrite.png)
+
+Larger prose files then go through libbsc's Burrows–Wheeler transform, which sorts the text so that similar contexts sit together. Smaller ones mostly use PPMd. This figure sorts the original text. ARYM sorts the rewritten version.
+
+![Sorting Shakespeare groups the letter t before he](text/5-sorting.png)
+
+[Size margin on every collection](../benchmarks/text-sweep/wide/extended/ARYM-collections.png) · [Script for these figures](text/make.py) · [Earlier block modes](modes.png)
 
 ## Images
 
