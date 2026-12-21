@@ -68,13 +68,33 @@ cmp input.ppm build/restored.ppm
 
 Use canonical RGB8 PPM with the exact header `P6\nWIDTH HEIGHT\n255\n` and packed RGB bytes. Use the same image executable in both directions. Other builds include Color, Blend, Lift, Fast, Bands and Rapid.
 
-![Measured three-worker image compression ratios and encoding speeds](docs/images.png)
+### Image benchmark
+
+![Three-worker compression frontier on the New Image Compression Test Set. ARYM Color, Blend and rANS extend the JPEG XL frontier.](docs/images.png)
 
 On the 14 RGB8 images of the New Image Compression Test Set, ARYM rANS encoded at **55.6 MP/s** versus **31.5 MP/s** for JPEG XL effort 3. Both used three workers on an Apple M4 Max. The ARYM archives totaled 199,532,085 bytes versus 201,436,764 bytes for JPEG XL, a 0.95% reduction. JPEG XL effort 7 produced the smallest archives overall.
 
 The chart shows all seven tested three-worker JPEG XL efforts and the three ARYM variants on the measured frontier. Shading connects measured points. It does not indicate performance at untested settings. Image speed covers encoding only. Text speed covers the full round trip.
 
 [All 19 settings](benchmarks/derived/images/summary.csv) · [45 passes](benchmarks/derived/images/rounds.csv) · [630 verified round trips](benchmarks/raw/images-rerun) · [Protocol and earlier runs](benchmarks/README.md#image-rerun)
+
+### How ARYM rANS compresses an image
+
+**1. Use green as a reference.** In these four pixels, red, green and blue all rise together. Subtracting green leaves two constant differences. ARYM takes one more reversible step, using half the red difference to adjust the blue difference.
+
+![Across four progressively brighter pixels, red minus green stays at +30 and blue minus green stays at −25.](docs/color.png)
+
+**2. Predict the next value.** The next two figures use Kodak image 03, a development image outside the benchmark. Using nearby pixels and earlier errors, ARYM predicts a green value of 145. The encoder stores the error of +2. The decoder repeats the prediction and adds 2 to recover 147 exactly.
+
+![A five-by-five patch of the green channel illustrates how the decoder recovers the bottom-right value of 147.](docs/pixel.png)
+
+**3. Give common errors shorter codes.** On this image, 70.2% of green values were within two levels of the prediction. ARYM groups errors by local detail so that smooth areas and textured areas can use different probability tables. Within each group, rANS spends fewer bits on average on more frequent errors.
+
+![Green-channel prediction errors cluster around zero, with 22.4% of predictions exactly right.](docs/errors.png)
+
+**4. Encode the three channels in parallel.** Each worker predicts and encodes one transformed channel into its own rANS stream. The archive carries all three streams, their probability tables and a checksum. The decoder reverses the color transform and verifies the reconstructed file.
+
+![Three workers independently predict values and encode their errors into three streams in one archive.](docs/parallel.png)
 
 ## License and credits
 
