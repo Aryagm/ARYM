@@ -61,7 +61,7 @@ The text experiment uses reversible layout and word transforms with a libbsc Bur
 
 ![ARYM Adaptive's size margin on every collection](benchmarks/text-sweep/wide/extended/ARYM-collections.png)
 
-Adaptive reached the measured frontier on 13 of 15 collections. Kanzi settings beat it on Canterbury and Pizza & Chili. Some collections include development inputs. Timing includes startup and I/O, and some settings ran once.
+Adaptive reached the measured frontier on 13 of 15 collections. Kanzi settings beat it on Canterbury and Pizza & Chili. Eight of the 15 were downloaded after the settings were locked and share no files with the development data, and Adaptive was ahead on all eight, though by just 0.08% on Brown. The other seven, including both losses, contain development inputs. Timing includes startup and I/O, and some settings ran once.
 
 In a [separate test](benchmarks/text-sweep/pgtest) on 100 PG-19 books, with settings locked before the books were downloaded, both modes were again on the frontier. Adaptive's files were 4.2% smaller than those of Kanzi level 7, the smallest of the 17 external settings at least as fast.
 
