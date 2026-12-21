@@ -1,0 +1,17 @@
+Original books, methods, verified rows: 100 23 6923
+Layout1 Counter({'5052': 69, '5054': 31})
+Smaller than every non-ARYM baseline: 80
+Kanzi8 win/tie/loss 80 0 20 saved bytes 147289 aggregate % 1.485 speed factor 3.413 leave-one-out bytes saved range 137882 155025
+Kanzi7 win/tie/loss 98 0 2 saved bytes 358232 aggregate % 3.536 speed factor 0.727 leave-one-out bytes saved range 314941 362023
+Speed1 win/tie/loss 80 20 0 saved bytes 377208 aggregate % 3.717 speed factor 0.942 leave-one-out bytes saved range 329372 377208
+pass 1 10.617 dominators []
+pass 2 10.649 dominators []
+pass 3 10.466 dominators []
+Layout2 Counter({'5052': 69, '5054': 31})
+Smaller than every non-ARYM baseline: 91
+Kanzi8 win/tie/loss 91 0 9 saved bytes 217521 aggregate % 2.193 speed factor 3.197 leave-one-out bytes saved range 202426 221985
+Kanzi7 win/tie/loss 99 0 1 saved bytes 428464 aggregate % 4.23 speed factor 0.681 leave-one-out bytes saved range 376737 430209
+Speed2 win/tie/loss 80 20 0 saved bytes 373346 aggregate % 3.706 speed factor 0.955 leave-one-out bytes saved range 325980 373346
+pass 1 9.943 dominators []
+pass 2 10.004 dominators []
+pass 3 9.715 dominators []

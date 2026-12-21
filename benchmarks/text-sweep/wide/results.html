@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><style>
+body{font:14px system-ui;margin:8px;color:var(--foreground,#292832);font-variant-numeric:tabular-nums}
+h3{font-size:19px;margin:0 0 5px}p{margin:0 0 14px;opacity:.8;font-size:13px}
+.row{display:grid;grid-template-columns: minmax(110px,1fr) 2fr 65px minmax(85px,.8fr);gap:8px;align-items:center;min-height:28px;font-size:13px}
+.row:hover{background:#8881}.row>span:nth-child(3){text-align:right;font-weight:600}.row>span:last-child{text-align:right}
+.bar{position:relative;height:100%;background:linear-gradient(to right, transparent calc(50% - .5px),#8888 calc(50% - .5px),#8888 calc(50% + .5px),transparent calc(50% + .5px))}
+i{height:11px;position:absolute;top:calc(50% - 5.5px);border-radius:2px}
+.head{font-size:11px;opacity:.8;border-bottom:1px solid #8885}.head span:nth-child(2){display:flex;justify-content:space-between}
+#detail{font-size:12px;min-height:35px;padding-top:9px;border-top:1px solid #8885}
+@media(max-width:520px){.row{grid-template-columns:95px 1fr 53px 68px;font-size:11px;gap:4px}.head{font-size:10px}}
+</style><h3>ARYM Adaptive · archive size advantage</h3>
+<p>Compared with the smallest rival archive at equal or higher round-trip speed</p>
+<div class="row head"><span>Collection</span><span>Larger <b>Smaller</b></span><span>Margin</span><span>Rival</span></div>
+<div id="rows"></div><div id="detail">Select any row to compare archive sizes and speeds.</div>
+<script>const data=[["Gutenberg novels", "BSC2p", 4.226919119278961, 35.828940407393645, 43.19898236414937, 1329112, 1387772, 4.630667693918947], ["Calgary", "Kanzi7", 2.9353607879254895, 8.318461311743606, 11.292057630183324, 516413, 532030, 3.876678162633396], ["Canterbury Large", "BSC2p", 2.245010299026917, 45.594629891472664, 46.58191026989446, 1101034, 1126320, 5.922425647164393], ["NLTK Gutenberg", "Kanzi7", 2.0215655004400035, 15.610795662256068, 16.384665938174106, 2692175, 2747722, 4.380591157707058], ["Reuters", "BSC2", 1.921634407414563, 42.52182948445027, 55.55375657921983, 1705010, 1738416, 5.19506571808963], ["Silesia Dickens", "BSC2", 1.752264363247158, 45.796499363468335, 56.34081771228293, 2219548, 2259134, 4.592126865469907], ["State of the Union", "Kanzi7", 1.6488286050549084, 2.73023574463189, 3.5138524982429513, 605021, 615164, 3.427481029584097], ["Inaugural", "PPMd5", 1.2199633105093532, 1.5722227394112136, 1.952205285118243, 261694, 264926, 3.1496633472681834], ["WikiText-2 Raw", "BSC2", 1.1898881073918122, 35.355251865217454, 48.504978278893894, 3024372, 3060792, 4.413064596550953], ["Cornell", "BSC2", 1.1177970807595972, 38.88007791544129, 42.493338442885786, 1784272, 1804442, 4.364806486903342], ["WMT13", "7zPPMd12", 1.0939571580835472, 6.993649202401637, 7.220023633442738, 608739, 615472, 4.05764210934407], ["WebText", "Kanzi7", 0.7721801614453017, 10.818738627181009, 12.66619610999566, 427531, 430858, 4.037517747251076], ["Brown", "Kanzi7", 0.07944342064603038, 8.866816370668689, 14.261611517933941, 1597352, 1598622, 3.8658786541726555], ["Canterbury", "Kanzi7", -0.4094649525760996, 10.33846036109243, 12.838180035417295, 303829, 302590, 3.9031264296693204], ["Pizza & Chili", "Kanzi7auto", -1.3439044905711572, 48.69740968090727, 80.17690399716504, 9337574, 9213750, 5.6148202948645975]]
+const scale=48/Math.max(...data.map(x=>Math.abs(x[2])))
+for(let [g,n,v,s,t,a,b,r] of data){
+let el=document.createElement('div');el.className='row';el.tabIndex=0
+el.innerHTML='<span>'+g+'</span><div class="bar"><i style="background:'+(v>0?'#9871ed':'#e28a42')+';left:'+(50+Math.min(0,v*scale))+'%;width:'+Math.abs(v*scale)+'%"></i></div><span>'+(v>0?'+':'')+v.toFixed(2)+'%</span><span>'+n+'</span>'
+el.onfocus=el.onclick=el.onpointerenter=()=>document.getElementById('detail').textContent=g+' · ARYM '+a.toLocaleString()+' bytes at '+s.toFixed(2)+' MB/s · '+n+' '+b.toLocaleString()+' bytes at '+t.toFixed(2)+' MB/s'
+document.getElementById('rows').append(el)}
+</script>

@@ -1,0 +1,187 @@
+{
+  "jobs": {
+    "Speed1": [
+      "../bwtspeed/arym phase4-fast @ #",
+      "../bwtspeed/arym d @ #"
+    ],
+    "Speed2": [
+      "../bwtspeed/arym phase4 @ #",
+      "../bwtspeed/arym d @ #"
+    ],
+    "Layout1": [
+      "./pgtest/frozen/arym phase4-fast @ #",
+      "./pgtest/frozen/arym d @ #"
+    ],
+    "Layout2": [
+      "./pgtest/frozen/arym phase4 @ #",
+      "./pgtest/frozen/arym d @ #"
+    ],
+    "BSC0": [
+      "../../../bsc/bsc e @ # -e0 -T4",
+      "../../../bsc/bsc d @ # -e0 -T4"
+    ],
+    "BSC0p": [
+      "../../../bsc/bsc e @ # -e0p -T4",
+      "../../../bsc/bsc d @ # -e0p -T4"
+    ],
+    "BSC1": [
+      "../../../bsc/bsc e @ # -e1 -T4",
+      "../../../bsc/bsc d @ # -e1 -T4"
+    ],
+    "BSC2": [
+      "../../../bsc/bsc e @ # -e2 -T4",
+      "../../../bsc/bsc d @ # -e2 -T4"
+    ],
+    "BSC1p": [
+      "../../../bsc/bsc e @ # -e1p -T4",
+      "../../../bsc/bsc d @ # -e1p -T4"
+    ],
+    "BSC2p": [
+      "../../../bsc/bsc e @ # -e2p -T4",
+      "../../../bsc/bsc d @ # -e2p -T4"
+    ],
+    "Kanzi5": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 5 -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi6": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 6 -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi7": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 7 -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi6auto": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 6 -b auto -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi7auto": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 7 -b auto -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi-CM": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -t TEXT+UTF+BWT+LZP -e CM -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Zstd9": [
+      "zstd -q -T4 -9 @ -o #",
+      "zstd -q -d @ -o #"
+    ],
+    "Zstd19": [
+      "zstd -q -T4 -19 @ -o #",
+      "zstd -q -d @ -o #"
+    ],
+    "Repeat1": [
+      "./scale/repeat/arym phase4-fast @ #",
+      "./scale/repeat/arym d @ #"
+    ],
+    "Repeat2": [
+      "./scale/repeat/arym phase4 @ #",
+      "./scale/repeat/arym d @ #"
+    ],
+    "PPMd6": [
+      "../../../ppm c 6",
+      "../../../ppm d 6"
+    ],
+    "PPMd8": [
+      "../../../ppm c 8",
+      "../../../ppm d 8"
+    ],
+    "Kanzi8": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 8 -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ]
+  },
+  "hashes": {
+    "more/data/test.txt": "bbf94c53a05abe9ee670d3b6343608095822c85e26de37c70b24fc571964574a",
+    "more/data/validation.txt": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f",
+    "more/data/train.txt": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "more/data/cs.txt": "b808a2efe8668fc5dad69151895cc8cfaf0e2052dc4494c44c628668135a6937",
+    "more/data/de.txt": "d7ea35ab91ff3709e03ad9cb6bf5b4f2cc775cd2d72efd5254c4aec5e69663ca",
+    "more/data/en.txt": "10508764e65df03cb040ba7d5f6afc0a6fbbf66ebc1f8959c7a5c5370231168f",
+    "more/data/es.txt": "46bb6c7622add706be2bb4d063c70c10630e71c0449091cbe519802080e0af2a",
+    "more/data/fr.txt": "fa4857e3676b643beba65578b83459186a1c5dc50feae81fa3ae348504feaf06",
+    "more/data/ru.txt": "f0ef0deb66f3677d6a13c5496f582328c2e01d947b45bff9e3dc5f62e1c550a4",
+    "more/data/brown-a": "cde8d8556ae4018ea2c1285dfdb368b8922525e83aa76d3fdfe15a9c8c52a236",
+    "more/data/brown-b": "29be68b908b6bfe65eaa12797f0916ddfbe639dc27379ab6e9c444ffdc81dba4",
+    "more/data/brown-c": "e06a958104452557d394306e0fc48259ec39e618550b2b30b59f9ecbd7d17214",
+    "more/data/brown-d": "4af9838a35023d00049a1c910d86cce442c25051586e0401241f3501458511d2",
+    "more/data/brown-e": "97787b6f0f82fd6596943ab92eb6be9cd925cb26fcff0abad49a54a79c22cc8f",
+    "more/data/brown-f": "d2d45aed57647bb5d67b1f1eb2d8c6880c5bbf4982207ffccf4b6f2162b53274",
+    "more/data/brown-g": "5dfa95dda78b9da165e3a0d7a69c0fcc9c5c7dfc3a3cc0abe61c566bf6c91ce5",
+    "more/data/brown-h": "33b30f743c7059f065133923808afd77a29bafd35aa04ff3a424b1be30054816",
+    "more/data/brown-j": "3f53d42b8479c5bb8325f07c0a453ecb874f5328837be0b4869849bc94a0bb43",
+    "more/data/brown-k": "555187db080a7a53719e4a3a517ab3ed27a1e257c7a271c32ca07271797120cf",
+    "more/data/brown-l": "290421c383a005bb75357fa3e1b6d5f31d82bfea20a082f90f09bbd5b59b3c07",
+    "more/data/brown-m": "442a38088316cfc97c71f98f2114c54396ef41fa8a3f3ad5ba377895df2aa905",
+    "more/data/brown-n": "7e5619293e457447498ad7dc077c42733e57c52d688dd0cef7e91735047a2450",
+    "more/data/brown-p": "b725607778f8260d314597144f21a241114dd69a7f4c2378a3c70f218cc03f1a",
+    "more/data/brown-r": "d863836476863289efc2c5c7465bcaf93270e8e10f0495bbc341af9adf662b32",
+    "more/data/reuters-training": "c0d04351c7fb5a2f0613df72a88f7e56d45e7cc2d1b79eacfb2b58d65a815386",
+    "more/data/reuters-test": "b472957be6f3129df03b60910db7c5e2076b8f569e3d90aa9227d58a1ca1b271",
+    "more/data/movie-pos": "bf2f71536cf4f5c4c1da7782afe55aba18389e524ddbb6164e3a57a6c082807e",
+    "more/data/movie-neg": "5b6367495452573b8b64809a2512fb4cb87896be72a3be3b7c7130c365bbcfd5",
+    "more/data/english.50MB": "93564400c7aea529c953d8286b6aa6f6d4ef2075f308ef4e6941f05d771bf62d",
+    "../bwtspeed/arym": "49a78bb26dfb1d01e781ab5772ec8a55d9bf5783c005c685f37dff786bc0f254",
+    "./pgtest/frozen/arym": "762054a0212b9dfe422e7084e5ac3b34d14ddadae8954673bf9e4a25628c3070",
+    "../../../bsc/bsc": "3049b54037a485771d83e7d1b1fc3e896661071b2c265995575bf367082d08d2",
+    "../../../kanzi/kanzi": "f6ee3ea3230173e9cb142a87f6f9f1feec3d2e5e2760e322423e24b1bc6cb19a",
+    "zstd": "aff8169fb421bb925fb16c44a7e0143fa2c7a941dc45cce76b15062a2ce54917",
+    "./scale/repeat/arym": "4458aaf45868d4046458cc305070967149237646d6be48863283f34f725f97b4",
+    "../../../ppm": "7cdf9998206d78eb8fc147800a5164546831cbc9a9f81d4a2b08b9a6475487e8"
+  },
+  "groups": {
+    "WikiText-2 Raw": [
+      "data/test.txt",
+      "data/validation.txt",
+      "data/train.txt"
+    ],
+    "WMT13 cs": [
+      "data/cs.txt"
+    ],
+    "WMT13 de": [
+      "data/de.txt"
+    ],
+    "WMT13 en": [
+      "data/en.txt"
+    ],
+    "WMT13 es": [
+      "data/es.txt"
+    ],
+    "WMT13 fr": [
+      "data/fr.txt"
+    ],
+    "WMT13 ru": [
+      "data/ru.txt"
+    ],
+    "Brown": [
+      "data/brown-a",
+      "data/brown-b",
+      "data/brown-c",
+      "data/brown-d",
+      "data/brown-e",
+      "data/brown-f",
+      "data/brown-g",
+      "data/brown-h",
+      "data/brown-j",
+      "data/brown-k",
+      "data/brown-l",
+      "data/brown-m",
+      "data/brown-n",
+      "data/brown-p",
+      "data/brown-r"
+    ],
+    "Reuters": [
+      "data/reuters-training",
+      "data/reuters-test"
+    ],
+    "Cornell": [
+      "data/movie-pos",
+      "data/movie-neg"
+    ],
+    "Pizza & Chili": [
+      "data/english.50MB"
+    ]
+  }
+}

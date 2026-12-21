@@ -1,0 +1,18 @@
+screen Counter({'ok': 927, 'time cap': 581}) verified 15846 recheck 2400
+methods completed at least once 87 no complete group ['Kanzi-TPAQ', 'Kanzi-TPAQX', 'Kanzi7auto1', 'Kanzi8-4M', 'Kanzi9-1M', 'Kanzi9-4M', 'Kanzi9auto1', 'LPAQ8e', 'MCM default', 'MCM fast', 'PAQ8hp12', 'PAQ8px', 'WRT+Kanzi8', 'WRT+PPMd5', 'WRT+PPMd6', 'WRT+PPMd7', 'WRT+PPMd8', 'ZPAQ4', 'ZPAQ5', 'cmix', 'zstd22']
+single 13 any 13
+Canterbury [['Kanzi7', 'Kanzi-CM', 'Kanzi7-1M', 'Kanzi7-4M'], ['Kanzi7', 'Kanzi-CM', 'Kanzi7-1M', 'Kanzi7-4M'], ['Kanzi7', 'Kanzi-CM', 'Kanzi7-1M', 'Kanzi7-4M']]
+Canterbury Large [[], [], []]
+Calgary [[], [], []]
+Silesia Dickens [[], [], []]
+Gutenberg novels [[], [], []]
+gutenberg [[], [], []]
+inaugural [[], [], []]
+state_union [[], [], []]
+webtext [[], [], []]
+WikiText-2 Raw [[], [], []]
+WMT13 combined [[], [], []]
+Brown [[], [], []]
+Reuters [[], [], []]
+Cornell [[], [], []]
+Pizza & Chili [['Kanzi6auto', 'Kanzi7auto'], ['Kanzi6auto', 'Kanzi7auto'], ['Kanzi6auto', 'Kanzi7auto']]

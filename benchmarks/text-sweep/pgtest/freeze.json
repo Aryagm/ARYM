@@ -1,0 +1,111 @@
+{
+  "jobs": {
+    "Speed1": [
+      "../bwtspeed/arym phase4-fast @ #",
+      "../bwtspeed/arym d @ #"
+    ],
+    "Speed2": [
+      "../bwtspeed/arym phase4 @ #",
+      "../bwtspeed/arym d @ #"
+    ],
+    "Layout1": [
+      "./pgtest/frozen/arym phase4-fast @ #",
+      "./pgtest/frozen/arym d @ #"
+    ],
+    "Layout2": [
+      "./pgtest/frozen/arym phase4 @ #",
+      "./pgtest/frozen/arym d @ #"
+    ],
+    "BSC0": [
+      "../../../bsc/bsc e @ # -e0 -T4",
+      "../../../bsc/bsc d @ # -e0 -T4"
+    ],
+    "BSC0p": [
+      "../../../bsc/bsc e @ # -e0p -T4",
+      "../../../bsc/bsc d @ # -e0p -T4"
+    ],
+    "BSC1": [
+      "../../../bsc/bsc e @ # -e1 -T4",
+      "../../../bsc/bsc d @ # -e1 -T4"
+    ],
+    "BSC2": [
+      "../../../bsc/bsc e @ # -e2 -T4",
+      "../../../bsc/bsc d @ # -e2 -T4"
+    ],
+    "BSC1p": [
+      "../../../bsc/bsc e @ # -e1p -T4",
+      "../../../bsc/bsc d @ # -e1p -T4"
+    ],
+    "BSC2p": [
+      "../../../bsc/bsc e @ # -e2p -T4",
+      "../../../bsc/bsc d @ # -e2p -T4"
+    ],
+    "Kanzi5": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 5 -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi6": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 6 -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi7": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 7 -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi6auto": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 6 -b auto -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi7auto": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 7 -b auto -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi-CM": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -t TEXT+UTF+BWT+LZP -e CM -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Zstd9": [
+      "zstd -q -T4 -9 @ -o #",
+      "zstd -q -d @ -o #"
+    ],
+    "Zstd19": [
+      "zstd -q -T4 -19 @ -o #",
+      "zstd -q -d @ -o #"
+    ],
+    "Repeat1": [
+      "./scale/repeat/arym phase4-fast @ #",
+      "./scale/repeat/arym d @ #"
+    ],
+    "Repeat2": [
+      "./scale/repeat/arym phase4 @ #",
+      "./scale/repeat/arym d @ #"
+    ],
+    "PPMd6": [
+      "../../../ppm c 6",
+      "../../../ppm d 6"
+    ],
+    "PPMd8": [
+      "../../../ppm c 8",
+      "../../../ppm d 8"
+    ],
+    "Kanzi8": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 8 -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ]
+  },
+  "hashes": {
+    "../bwtspeed/arym": "49a78bb26dfb1d01e781ab5772ec8a55d9bf5783c005c685f37dff786bc0f254",
+    "./pgtest/frozen/arym": "762054a0212b9dfe422e7084e5ac3b34d14ddadae8954673bf9e4a25628c3070",
+    "../../../bsc/bsc": "3049b54037a485771d83e7d1b1fc3e896661071b2c265995575bf367082d08d2",
+    "../../../kanzi/kanzi": "f6ee3ea3230173e9cb142a87f6f9f1feec3d2e5e2760e322423e24b1bc6cb19a",
+    "zstd": "aff8169fb421bb925fb16c44a7e0143fa2c7a941dc45cce76b15062a2ce54917",
+    "./scale/repeat/arym": "4458aaf45868d4046458cc305070967149237646d6be48863283f34f725f97b4",
+    "../../../ppm": "7cdf9998206d78eb8fc147800a5164546831cbc9a9f81d4a2b08b9a6475487e8"
+  },
+  "utc": "2026-12-21T07:53:55.128272+00:00",
+  "primary": [
+    "Layout1",
+    "Layout2"
+  ],
+  "protocol": "All 100 official test books separately. One warmup book, three shuffled timed passes. Total bytes and median whole-pass round-trip speed. Same 23 settings as validation."
+}

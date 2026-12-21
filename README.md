@@ -30,6 +30,16 @@ Choose `dense`, `shared` or `turbo` to encode. The decoder reads the mode from t
 
 ## Text results
 
+Two frozen modes extend the measured frontier against 71 external settings with complete results across 15 collections (196 inputs). Adaptive reached **4.303× at 15.64 MB/s** and Static reached **4.272× at 18.21 MB/s**. These are geometric means of compression ratio and round-trip throughput on an Apple M4 Max.
+
+![Text compression Pareto frontier, close-up](benchmarks/text-sweep/wide/extended/ARYM-pareto.png)
+
+The text experiment uses reversible layout and word transforms with a libbsc Burrows–Wheeler backend on eligible streams. Other paths include PPMd and context mixing. The [frozen benchmark build](benchmarks/text-sweep#try-the-measured-text-build) is separate from the quick-start executable.
+
+Adaptive reached the measured frontier on 13 of 15 collections. Some collections include development inputs. Timing includes startup and I/O, and some settings ran once. [Complete plot](benchmarks/text-sweep/wide/extended/ARYM-pareto-full.png) · [Logs and methodology](benchmarks/text-sweep) · [Separate PG-19 test](benchmarks/text-sweep/pgtest) · [Image results](#images)
+
+### Earlier mixed-file experiment
+
 | Mode | Compression ratio | Round-trip speed |
 | --- | ---: | ---: |
 | Dense | 7.53× | 3.13 MB/s |

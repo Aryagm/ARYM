@@ -1,0 +1,16 @@
+Canterbury 84 Kanzi7 Kanzi-CM Kanzi7-1M Kanzi7-4M NONE
+Canterbury Large 69 pass Speed1 Speed2 Layout1 Layout2 Repeat1 Repeat2
+Calgary 87 pass Speed1 Speed2 Layout1 Layout2 Repeat1 Repeat2
+Silesia Dickens 66 pass Speed1 Speed2 Layout1 Layout2 Repeat1 Repeat2
+Gutenberg novels 70 pass Speed1 Speed2 Layout1 Layout2 Repeat1 Repeat2
+gutenberg 76 pass Speed1 Speed2 Layout1 Layout2 Repeat1 Repeat2
+inaugural 90 pass Speed1 Speed2 Layout1 Layout2 Repeat1 Repeat2
+state_union 91 pass Speed1 Speed2 Layout1 Layout2 Repeat1 Repeat2
+webtext 84 pass Speed2 Layout2 Repeat2
+WikiText-2 Raw 69 pass Speed1 Speed2 Layout1 Layout2 Repeat1 Repeat2
+WMT13 combined 94 pass Speed1 Speed2 Layout1 Layout2 Repeat1 Repeat2
+Brown 91 7zPPMd6 NONE
+Reuters 70 pass Speed1 Speed2 Layout1 Layout2 Repeat1 Repeat2
+Cornell 69 pass Speed1 Speed2 Layout1 Layout2 Repeat1 Repeat2
+Pizza & Chili 72 Kanzi6auto Kanzi7auto NONE
+rechecks 28

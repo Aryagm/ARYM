@@ -1,0 +1,103 @@
+{
+  "Canterbury": [
+    "Layout2",
+    "Kanzi7",
+    "Kanzi-CM",
+    "Kanzi7-1M",
+    "Kanzi7-4M"
+  ],
+  "Canterbury Large": [
+    "Layout2",
+    "BSC2p",
+    "Speed2",
+    "Layout1"
+  ],
+  "Calgary": [
+    "Layout2",
+    "Kanzi7",
+    "Layout1",
+    "Repeat2"
+  ],
+  "Silesia Dickens": [
+    "Layout2",
+    "BSC2",
+    "Speed2",
+    "Speed1"
+  ],
+  "Gutenberg novels": [
+    "Layout2",
+    "BSC2p",
+    "Layout1",
+    "Speed1"
+  ],
+  "gutenberg": [
+    "Layout2",
+    "Kanzi7",
+    "Kanzi-CM",
+    "Kanzi7-4M",
+    "Layout1",
+    "Speed1"
+  ],
+  "inaugural": [
+    "Layout2",
+    "PPMd5",
+    "Repeat2"
+  ],
+  "state_union": [
+    "Layout2",
+    "Kanzi7",
+    "Speed1"
+  ],
+  "webtext": [
+    "Layout2",
+    "Kanzi7",
+    "Speed2"
+  ],
+  "WikiText-2 Raw": [
+    "Layout2",
+    "BSC2",
+    "Speed2",
+    "Layout1",
+    "Repeat2",
+    "Repeat1"
+  ],
+  "WMT13 combined": [
+    "Layout2",
+    "7zPPMd8",
+    "Layout1",
+    "Repeat2",
+    "Repeat1"
+  ],
+  "Brown": [
+    "Layout2",
+    "PPMd6",
+    "7zPPMd6",
+    "7zPPMd8",
+    "7zPPMd7",
+    "Speed2",
+    "Layout1",
+    "Repeat2",
+    "Speed1",
+    "Repeat1"
+  ],
+  "Reuters": [
+    "Layout2",
+    "BSC2",
+    "Speed2",
+    "Repeat2",
+    "Repeat1"
+  ],
+  "Cornell": [
+    "Layout2",
+    "BSC2",
+    "Speed2",
+    "Repeat2",
+    "Speed1",
+    "Repeat1"
+  ],
+  "Pizza & Chili": [
+    "Layout2",
+    "Kanzi6auto",
+    "Kanzi7auto"
+  ]
+}

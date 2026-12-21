@@ -1,0 +1,153 @@
+{
+  "jobs": {
+    "Speed1": [
+      "../bwtspeed/arym phase4-fast @ #",
+      "../bwtspeed/arym d @ #"
+    ],
+    "Speed2": [
+      "../bwtspeed/arym phase4 @ #",
+      "../bwtspeed/arym d @ #"
+    ],
+    "Layout1": [
+      "./pgtest/frozen/arym phase4-fast @ #",
+      "./pgtest/frozen/arym d @ #"
+    ],
+    "Layout2": [
+      "./pgtest/frozen/arym phase4 @ #",
+      "./pgtest/frozen/arym d @ #"
+    ],
+    "BSC0": [
+      "../../../bsc/bsc e @ # -e0 -T4",
+      "../../../bsc/bsc d @ # -e0 -T4"
+    ],
+    "BSC0p": [
+      "../../../bsc/bsc e @ # -e0p -T4",
+      "../../../bsc/bsc d @ # -e0p -T4"
+    ],
+    "BSC1": [
+      "../../../bsc/bsc e @ # -e1 -T4",
+      "../../../bsc/bsc d @ # -e1 -T4"
+    ],
+    "BSC2": [
+      "../../../bsc/bsc e @ # -e2 -T4",
+      "../../../bsc/bsc d @ # -e2 -T4"
+    ],
+    "BSC1p": [
+      "../../../bsc/bsc e @ # -e1p -T4",
+      "../../../bsc/bsc d @ # -e1p -T4"
+    ],
+    "BSC2p": [
+      "../../../bsc/bsc e @ # -e2p -T4",
+      "../../../bsc/bsc d @ # -e2p -T4"
+    ],
+    "Kanzi5": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 5 -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi6": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 6 -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi7": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 7 -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi6auto": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 6 -b auto -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi7auto": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 7 -b auto -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi-CM": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -t TEXT+UTF+BWT+LZP -e CM -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Zstd9": [
+      "zstd -q -T4 -9 @ -o #",
+      "zstd -q -d @ -o #"
+    ],
+    "Zstd19": [
+      "zstd -q -T4 -19 @ -o #",
+      "zstd -q -d @ -o #"
+    ],
+    "Repeat1": [
+      "./scale/repeat/arym phase4-fast @ #",
+      "./scale/repeat/arym d @ #"
+    ],
+    "Repeat2": [
+      "./scale/repeat/arym phase4 @ #",
+      "./scale/repeat/arym d @ #"
+    ],
+    "PPMd6": [
+      "../../../ppm c 6",
+      "../../../ppm d 6"
+    ],
+    "PPMd8": [
+      "../../../ppm c 8",
+      "../../../ppm d 8"
+    ],
+    "Kanzi8": [
+      "../../../kanzi/kanzi -c -v 0 -i @ -o # -l 8 -j 4 -f",
+      "../../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ]
+  },
+  "hashes": {
+    "../../../../publish/data/canterbury/alice29.txt": "7467306ee0feed4971260f3c87421154a05be571d944e9cb021a5713700c38f0",
+    "../../../../publish/data/canterbury/asyoulik.txt": "eaa3526fe53859f34ecdf255712f9ecf0b2c903451d4755b2edaa2e2599cb0fc",
+    "../../../../publish/data/canterbury/lcet10.txt": "5314ba1dbb03f471df88bec6cd120a938ef60d0fd3511c5c1dce61bf7463245f",
+    "../../../../publish/data/canterbury/plrabn12.txt": "07e2e0b461af78c7c647cb53dab39de560198e16f799b4516eccf0fbd69f764c",
+    "../../../../publish/data/large/bible.txt": "4e0a7e8dff7d9c82dbded57305c0ca3cdd3c4ca014db27121782fe9710f4723f",
+    "../../../finaltext/world192.txt": "1aebdc97d29904b25791da9aa32be90b69d7da6dc0ac9b95512ed27ed40d2112",
+    "../../../../.tools/calgary/book1": "9ffa47cd93bccd732f20e0c304203cfbc1b8a91bedac536e2d8f6051003d9951",
+    "../../../../.tools/calgary/book2": "c8538730cf2ce6a243acf3eb299c43d619b5c695d892f4884df796c13081fdf8",
+    "../../../../.tools/calgary/news": "7f0482f9774681429eb7021050c17966f6acf19450e170de6611e1ed953d42e8",
+    "../../../../.tools/calgary/paper1": "8d9c42d9fa58b5bce1a8b5fae3cc27c9eb7cc7a032bc12a633d44e816497e143",
+    "../../../../.tools/calgary/paper2": "dc4b9cf68094c632a920f4e76d0a0a8b9617b624c36928ca46a5d29798c5bbbe",
+    "../../../../.tools/calgary/paper3": "c3e1ba94849992147cf68531311cf6512c9032b88f548d3e2d62cb659aef19d8",
+    "../../../../.tools/calgary/paper4": "aeecc3ff5b2e497e35fbd2d2190627fff4818dabf7aee9734ac090c21b04739b",
+    "../../../../.tools/calgary/paper5": "7a4b1ee6aa419ca362a9bbae383287fe8fee4324c9d6aefa7e94b6d845452ee8",
+    "../../../../.tools/calgary/paper6": "8f38dd101a4e0c0e4acefec93d5da8198db593557e9e0019140e2dff24b1b080",
+    "../../../silesia/data/dickens": "b24c37886142e11d0ee687db6ab06f936207aa7f2ea1fd1d9a36763c7a507e6a",
+    "../dual/pg1184.txt": "99245b8f3f6b637a3670d37305bb1ba52003f05797b6638571562999fd623f9c",
+    "pg135.txt": "6cf3b9d6fc5e6f733737425267d3af296d7f99f9b9fd1d255a3ab7689a6346ab",
+    "../bwtspeed/arym": "49a78bb26dfb1d01e781ab5772ec8a55d9bf5783c005c685f37dff786bc0f254",
+    "./pgtest/frozen/arym": "762054a0212b9dfe422e7084e5ac3b34d14ddadae8954673bf9e4a25628c3070",
+    "../../../bsc/bsc": "3049b54037a485771d83e7d1b1fc3e896661071b2c265995575bf367082d08d2",
+    "../../../kanzi/kanzi": "f6ee3ea3230173e9cb142a87f6f9f1feec3d2e5e2760e322423e24b1bc6cb19a",
+    "zstd": "aff8169fb421bb925fb16c44a7e0143fa2c7a941dc45cce76b15062a2ce54917",
+    "./scale/repeat/arym": "4458aaf45868d4046458cc305070967149237646d6be48863283f34f725f97b4",
+    "../../../ppm": "7cdf9998206d78eb8fc147800a5164546831cbc9a9f81d4a2b08b9a6475487e8"
+  },
+  "groups": {
+    "Canterbury": [
+      "alice29.txt",
+      "asyoulik.txt",
+      "lcet10.txt",
+      "plrabn12.txt"
+    ],
+    "Canterbury Large": [
+      "bible.txt",
+      "world192.txt"
+    ],
+    "Calgary": [
+      "book1",
+      "book2",
+      "news",
+      "paper1",
+      "paper2",
+      "paper3",
+      "paper4",
+      "paper5",
+      "paper6"
+    ],
+    "Silesia Dickens": [
+      "dickens"
+    ],
+    "Gutenberg novels": [
+      "pg1184.txt",
+      "pg135.txt"
+    ]
+  }
+}

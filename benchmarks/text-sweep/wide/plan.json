@@ -1,0 +1,685 @@
+{
+  "jobs": {
+    "Kanzi1": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 1 -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi2": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 2 -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi3": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 3 -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi4": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 4 -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "WRT+Kanzi6": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 6 -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "WRT+Kanzi7": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 7 -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "WRT+Kanzi8": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 8 -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi8auto": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 8 -b auto -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi9": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 9 -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi9auto": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 9 -b auto -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi-TPAQ": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -t TEXT+UTF -e TPAQ -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi-TPAQX": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -t TEXT+UTF -e TPAQX -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "WRT+BSC0": [
+      "../../bsc/bsc e @ # -e0 -T4",
+      "../../bsc/bsc d @ # -e0 -T4"
+    ],
+    "WRT+BSC1": [
+      "../../bsc/bsc e @ # -e1 -T4",
+      "../../bsc/bsc d @ # -e1 -T4"
+    ],
+    "WRT+BSC2": [
+      "../../bsc/bsc e @ # -e2 -T4",
+      "../../bsc/bsc d @ # -e2 -T4"
+    ],
+    "PPMd4": [
+      "../../ppm c 4",
+      "../../ppm d 4"
+    ],
+    "PPMd5": [
+      "../../ppm c 5",
+      "../../ppm d 5"
+    ],
+    "WRT+PPMd5": [
+      "../../ppm c 5",
+      "../../ppm d 5"
+    ],
+    "WRT+PPMd6": [
+      "../../ppm c 6",
+      "../../ppm d 6"
+    ],
+    "PPMd7": [
+      "../../ppm c 7",
+      "../../ppm d 7"
+    ],
+    "WRT+PPMd7": [
+      "../../ppm c 7",
+      "../../ppm d 7"
+    ],
+    "WRT+PPMd8": [
+      "../../ppm c 8",
+      "../../ppm d 8"
+    ],
+    "PPMd10": [
+      "../../ppm c 10",
+      "../../ppm d 10"
+    ],
+    "PPMd12": [
+      "../../ppm c 12",
+      "../../ppm d 12"
+    ],
+    "bzip3": [
+      "../../bzip3/bzip3 -e -c",
+      "../../bzip3/bzip3 -d -c"
+    ],
+    "zstd1": [
+      "zstd -q --ultra --single-thread -1 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd2": [
+      "zstd -q --ultra --single-thread -2 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd3": [
+      "zstd -q --ultra --single-thread -3 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd4": [
+      "zstd -q --ultra --single-thread -4 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd5": [
+      "zstd -q --ultra --single-thread -5 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd6": [
+      "zstd -q --ultra --single-thread -6 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd7": [
+      "zstd -q --ultra --single-thread -7 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd8": [
+      "zstd -q --ultra --single-thread -8 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd9": [
+      "zstd -q --ultra --single-thread -9 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd10": [
+      "zstd -q --ultra --single-thread -10 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd11": [
+      "zstd -q --ultra --single-thread -11 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd12": [
+      "zstd -q --ultra --single-thread -12 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd13": [
+      "zstd -q --ultra --single-thread -13 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd14": [
+      "zstd -q --ultra --single-thread -14 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd15": [
+      "zstd -q --ultra --single-thread -15 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd16": [
+      "zstd -q --ultra --single-thread -16 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd17": [
+      "zstd -q --ultra --single-thread -17 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd18": [
+      "zstd -q --ultra --single-thread -18 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd19": [
+      "zstd -q --ultra --single-thread -19 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd20": [
+      "zstd -q --ultra --single-thread -20 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd21": [
+      "zstd -q --ultra --single-thread -21 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "zstd22": [
+      "zstd -q --ultra --single-thread -22 -c",
+      "zstd -q --ultra --single-thread -dc"
+    ],
+    "brotli1": [
+      "brotli  -q 1 -c",
+      "brotli  -dc"
+    ],
+    "brotli2": [
+      "brotli  -q 2 -c",
+      "brotli  -dc"
+    ],
+    "brotli3": [
+      "brotli  -q 3 -c",
+      "brotli  -dc"
+    ],
+    "brotli4": [
+      "brotli  -q 4 -c",
+      "brotli  -dc"
+    ],
+    "brotli5": [
+      "brotli  -q 5 -c",
+      "brotli  -dc"
+    ],
+    "brotli6": [
+      "brotli  -q 6 -c",
+      "brotli  -dc"
+    ],
+    "brotli7": [
+      "brotli  -q 7 -c",
+      "brotli  -dc"
+    ],
+    "brotli8": [
+      "brotli  -q 8 -c",
+      "brotli  -dc"
+    ],
+    "brotli9": [
+      "brotli  -q 9 -c",
+      "brotli  -dc"
+    ],
+    "brotli10": [
+      "brotli  -q 10 -c",
+      "brotli  -dc"
+    ],
+    "brotli11": [
+      "brotli  -q 11 -c",
+      "brotli  -dc"
+    ],
+    "xz1": [
+      "xz -T1 -1 -c",
+      "xz -T1 -dc"
+    ],
+    "xz3": [
+      "xz -T1 -3 -c",
+      "xz -T1 -dc"
+    ],
+    "xz6": [
+      "xz -T1 -6 -c",
+      "xz -T1 -dc"
+    ],
+    "xz9": [
+      "xz -T1 -9 -c",
+      "xz -T1 -dc"
+    ],
+    "xz9e": [
+      "xz -T1 -9e -c",
+      "xz -T1 -dc"
+    ],
+    "gzip1": [
+      "gzip  -1 -c",
+      "gzip  -dc"
+    ],
+    "gzip6": [
+      "gzip  -6 -c",
+      "gzip  -dc"
+    ],
+    "gzip9": [
+      "gzip  -9 -c",
+      "gzip  -dc"
+    ],
+    "bzip29": [
+      "bzip2  -9 -c",
+      "bzip2  -dc"
+    ],
+    "lz41": [
+      "lz4 -q -1 -c",
+      "lz4 -q -dc"
+    ],
+    "lz49": [
+      "lz4 -q -9 -c",
+      "lz4 -q -dc"
+    ],
+    "LPAQ8e": [
+      "../lpaq8e 6 @ #",
+      "../lpaq8e d @ #"
+    ],
+    "ZPAQ1": [
+      "../../zstream c @ # 1",
+      "../../zstream d @ # 1"
+    ],
+    "ZPAQ2": [
+      "../../zstream c @ # 2",
+      "../../zstream d @ # 2"
+    ],
+    "ZPAQ3": [
+      "../../zstream c @ # 3",
+      "../../zstream d @ # 3"
+    ],
+    "ZPAQ4": [
+      "../../zstream c @ # 4",
+      "../../zstream d @ # 4"
+    ],
+    "ZPAQ5": [
+      "../../zstream c @ # 5",
+      "../../zstream d @ # 5"
+    ],
+    "7zPPMd6": [
+      "./7zz a -t7z -m0=PPMd:o=6:mem=128m -mmt=1 -si a.7z",
+      "./7zz x -so a.7z"
+    ],
+    "7zPPMd8": [
+      "./7zz a -t7z -m0=PPMd:o=8:mem=128m -mmt=1 -si a.7z",
+      "./7zz x -so a.7z"
+    ],
+    "MCM fast": [
+      "mcm/mcm -f6 book.txt a.mcm",
+      "mcm/mcm d a.mcm out"
+    ],
+    "MCM default": [
+      "mcm/mcm book.txt a.mcm",
+      "mcm/mcm d a.mcm out"
+    ],
+    "PAQ8hp12": [
+      "../hp -5 a.paq book.txt",
+      "../hp a.paq"
+    ],
+    "PAQ8px": [
+      "pxbuild/paq8px -1 book.txt a.paq8px218",
+      "pxbuild/paq8px -d a.paq8px218 book.txt"
+    ],
+    "cmix": [
+      "../../../.tools/cm/cmix/cmix -c book.txt a.cm",
+      "../../../.tools/cm/cmix/cmix -d a.cm book.txt"
+    ],
+    "7zPPMd7": [
+      "./7zz a -t7z -m0=PPMd:o=7:mem=128m -mmt=1 -si a.7z",
+      "./7zz x -so a.7z"
+    ],
+    "7zPPMd10": [
+      "./7zz a -t7z -m0=PPMd:o=10:mem=128m -mmt=1 -si a.7z",
+      "./7zz x -so a.7z"
+    ],
+    "7zPPMd12": [
+      "./7zz a -t7z -m0=PPMd:o=12:mem=128m -mmt=1 -si a.7z",
+      "./7zz x -so a.7z"
+    ],
+    "BSC0-64": [
+      "../../bsc/bsc e @ # -e0 -b64 -T4",
+      "../../bsc/bsc d @ # -e0 -b64 -T4"
+    ],
+    "BSC0p-64": [
+      "../../bsc/bsc e @ # -e0p -b64 -T4",
+      "../../bsc/bsc d @ # -e0p -b64 -T4"
+    ],
+    "BSC1-64": [
+      "../../bsc/bsc e @ # -e1 -b64 -T4",
+      "../../bsc/bsc d @ # -e1 -b64 -T4"
+    ],
+    "BSC1p-64": [
+      "../../bsc/bsc e @ # -e1p -b64 -T4",
+      "../../bsc/bsc d @ # -e1p -b64 -T4"
+    ],
+    "BSC2-64": [
+      "../../bsc/bsc e @ # -e2 -b64 -T4",
+      "../../bsc/bsc d @ # -e2 -b64 -T4"
+    ],
+    "BSC2p-64": [
+      "../../bsc/bsc e @ # -e2p -b64 -T4",
+      "../../bsc/bsc d @ # -e2p -b64 -T4"
+    ],
+    "Kanzi6-1M": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 6 -b 1M -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi6-4M": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 6 -b 4M -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi7-1M": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 7 -b 1M -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi7-4M": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 7 -b 4M -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi8-1M": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 8 -b 1M -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi8-4M": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 8 -b 4M -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi9-1M": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 9 -b 1M -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "Kanzi9-4M": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 9 -b 4M -j 4 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 4 -f"
+    ],
+    "bzip3-4": [
+      "../../bzip3/bzip3 -e -j 4 -b 4 -c",
+      "../../bzip3/bzip3 -d -j 4 -c"
+    ],
+    "bsc-m03": [
+      "../../lean/trials/push/wide/m03-build/bsc-m03 e @ #",
+      "../../lean/trials/push/wide/m03-build/bsc-m03 d @ #"
+    ],
+    "Kanzi6auto1": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 6 -b auto -j 1 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 1 -f"
+    ],
+    "Kanzi7auto1": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 7 -b auto -j 1 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 1 -f"
+    ],
+    "Kanzi8auto1": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 8 -b auto -j 1 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 1 -f"
+    ],
+    "Kanzi9auto1": [
+      "../../kanzi/kanzi -c -v 0 -i @ -o # -l 9 -b auto -j 1 -f",
+      "../../kanzi/kanzi -d -v 0 -i @ -o # -j 1 -f"
+    ],
+    "7zLZMA1": [
+      "./7zz a -t7z -m0=LZMA2 -mx=1 -mmt=4 -si a.7z",
+      "./7zz x -so a.7z"
+    ],
+    "7zLZMA5": [
+      "./7zz a -t7z -m0=LZMA2 -mx=5 -mmt=4 -si a.7z",
+      "./7zz x -so a.7z"
+    ],
+    "7zLZMA9": [
+      "./7zz a -t7z -m0=LZMA2 -mx=9 -mmt=4 -si a.7z",
+      "./7zz x -so a.7z"
+    ]
+  },
+  "groups": {
+    "Canterbury": [
+      "../../../../publish/data/canterbury/alice29.txt",
+      "../../../../publish/data/canterbury/asyoulik.txt",
+      "../../../../publish/data/canterbury/lcet10.txt",
+      "../../../../publish/data/canterbury/plrabn12.txt"
+    ],
+    "Canterbury Large": [
+      "../../../../publish/data/large/bible.txt",
+      "../../../finaltext/world192.txt"
+    ],
+    "Calgary": [
+      "../../../../.tools/calgary/book1",
+      "../../../../.tools/calgary/book2",
+      "../../../../.tools/calgary/news",
+      "../../../../.tools/calgary/paper1",
+      "../../../../.tools/calgary/paper2",
+      "../../../../.tools/calgary/paper3",
+      "../../../../.tools/calgary/paper4",
+      "../../../../.tools/calgary/paper5",
+      "../../../../.tools/calgary/paper6"
+    ],
+    "Silesia Dickens": [
+      "../../../silesia/data/dickens"
+    ],
+    "Gutenberg novels": [
+      "../dual/pg1184.txt",
+      "pg135.txt"
+    ],
+    "gutenberg": [
+      "texts/nltk/gutenberg/austen-emma.txt",
+      "texts/nltk/gutenberg/austen-persuasion.txt",
+      "texts/nltk/gutenberg/austen-sense.txt",
+      "texts/nltk/gutenberg/bible-kjv.txt",
+      "texts/nltk/gutenberg/blake-poems.txt",
+      "texts/nltk/gutenberg/bryant-stories.txt",
+      "texts/nltk/gutenberg/burgess-busterbrown.txt",
+      "texts/nltk/gutenberg/carroll-alice.txt",
+      "texts/nltk/gutenberg/chesterton-ball.txt",
+      "texts/nltk/gutenberg/chesterton-brown.txt",
+      "texts/nltk/gutenberg/chesterton-thursday.txt",
+      "texts/nltk/gutenberg/edgeworth-parents.txt",
+      "texts/nltk/gutenberg/melville-moby_dick.txt",
+      "texts/nltk/gutenberg/milton-paradise.txt",
+      "texts/nltk/gutenberg/shakespeare-caesar.txt",
+      "texts/nltk/gutenberg/shakespeare-hamlet.txt",
+      "texts/nltk/gutenberg/shakespeare-macbeth.txt",
+      "texts/nltk/gutenberg/whitman-leaves.txt"
+    ],
+    "inaugural": [
+      "texts/nltk/inaugural/1789-Washington.txt",
+      "texts/nltk/inaugural/1793-Washington.txt",
+      "texts/nltk/inaugural/1797-Adams.txt",
+      "texts/nltk/inaugural/1801-Jefferson.txt",
+      "texts/nltk/inaugural/1805-Jefferson.txt",
+      "texts/nltk/inaugural/1809-Madison.txt",
+      "texts/nltk/inaugural/1813-Madison.txt",
+      "texts/nltk/inaugural/1817-Monroe.txt",
+      "texts/nltk/inaugural/1821-Monroe.txt",
+      "texts/nltk/inaugural/1825-Adams.txt",
+      "texts/nltk/inaugural/1829-Jackson.txt",
+      "texts/nltk/inaugural/1833-Jackson.txt",
+      "texts/nltk/inaugural/1837-VanBuren.txt",
+      "texts/nltk/inaugural/1841-Harrison.txt",
+      "texts/nltk/inaugural/1845-Polk.txt",
+      "texts/nltk/inaugural/1849-Taylor.txt",
+      "texts/nltk/inaugural/1853-Pierce.txt",
+      "texts/nltk/inaugural/1857-Buchanan.txt",
+      "texts/nltk/inaugural/1861-Lincoln.txt",
+      "texts/nltk/inaugural/1865-Lincoln.txt",
+      "texts/nltk/inaugural/1869-Grant.txt",
+      "texts/nltk/inaugural/1873-Grant.txt",
+      "texts/nltk/inaugural/1877-Hayes.txt",
+      "texts/nltk/inaugural/1881-Garfield.txt",
+      "texts/nltk/inaugural/1885-Cleveland.txt",
+      "texts/nltk/inaugural/1889-Harrison.txt",
+      "texts/nltk/inaugural/1893-Cleveland.txt",
+      "texts/nltk/inaugural/1897-McKinley.txt",
+      "texts/nltk/inaugural/1901-McKinley.txt",
+      "texts/nltk/inaugural/1905-Roosevelt.txt",
+      "texts/nltk/inaugural/1909-Taft.txt",
+      "texts/nltk/inaugural/1913-Wilson.txt",
+      "texts/nltk/inaugural/1917-Wilson.txt",
+      "texts/nltk/inaugural/1921-Harding.txt",
+      "texts/nltk/inaugural/1925-Coolidge.txt",
+      "texts/nltk/inaugural/1929-Hoover.txt",
+      "texts/nltk/inaugural/1933-Roosevelt.txt",
+      "texts/nltk/inaugural/1937-Roosevelt.txt",
+      "texts/nltk/inaugural/1941-Roosevelt.txt",
+      "texts/nltk/inaugural/1945-Roosevelt.txt",
+      "texts/nltk/inaugural/1949-Truman.txt",
+      "texts/nltk/inaugural/1953-Eisenhower.txt",
+      "texts/nltk/inaugural/1957-Eisenhower.txt",
+      "texts/nltk/inaugural/1961-Kennedy.txt",
+      "texts/nltk/inaugural/1965-Johnson.txt",
+      "texts/nltk/inaugural/1969-Nixon.txt",
+      "texts/nltk/inaugural/1973-Nixon.txt",
+      "texts/nltk/inaugural/1977-Carter.txt",
+      "texts/nltk/inaugural/1981-Reagan.txt",
+      "texts/nltk/inaugural/1985-Reagan.txt",
+      "texts/nltk/inaugural/1989-Bush.txt",
+      "texts/nltk/inaugural/1993-Clinton.txt",
+      "texts/nltk/inaugural/1997-Clinton.txt",
+      "texts/nltk/inaugural/2001-Bush.txt",
+      "texts/nltk/inaugural/2005-Bush.txt",
+      "texts/nltk/inaugural/2009-Obama.txt",
+      "texts/nltk/inaugural/2013-Obama.txt",
+      "texts/nltk/inaugural/2017-Trump.txt",
+      "texts/nltk/inaugural/2021-Biden.txt",
+      "texts/nltk/inaugural/2025-Trump.txt"
+    ],
+    "state_union": [
+      "texts/nltk/state_union/1945-Truman.txt",
+      "texts/nltk/state_union/1946-Truman.txt",
+      "texts/nltk/state_union/1947-Truman.txt",
+      "texts/nltk/state_union/1948-Truman.txt",
+      "texts/nltk/state_union/1949-Truman.txt",
+      "texts/nltk/state_union/1950-Truman.txt",
+      "texts/nltk/state_union/1951-Truman.txt",
+      "texts/nltk/state_union/1953-Eisenhower.txt",
+      "texts/nltk/state_union/1954-Eisenhower.txt",
+      "texts/nltk/state_union/1955-Eisenhower.txt",
+      "texts/nltk/state_union/1956-Eisenhower.txt",
+      "texts/nltk/state_union/1957-Eisenhower.txt",
+      "texts/nltk/state_union/1958-Eisenhower.txt",
+      "texts/nltk/state_union/1959-Eisenhower.txt",
+      "texts/nltk/state_union/1960-Eisenhower.txt",
+      "texts/nltk/state_union/1961-Kennedy.txt",
+      "texts/nltk/state_union/1962-Kennedy.txt",
+      "texts/nltk/state_union/1963-Johnson.txt",
+      "texts/nltk/state_union/1963-Kennedy.txt",
+      "texts/nltk/state_union/1964-Johnson.txt",
+      "texts/nltk/state_union/1965-Johnson-1.txt",
+      "texts/nltk/state_union/1965-Johnson-2.txt",
+      "texts/nltk/state_union/1966-Johnson.txt",
+      "texts/nltk/state_union/1967-Johnson.txt",
+      "texts/nltk/state_union/1968-Johnson.txt",
+      "texts/nltk/state_union/1969-Johnson.txt",
+      "texts/nltk/state_union/1970-Nixon.txt",
+      "texts/nltk/state_union/1971-Nixon.txt",
+      "texts/nltk/state_union/1972-Nixon.txt",
+      "texts/nltk/state_union/1973-Nixon.txt",
+      "texts/nltk/state_union/1974-Nixon.txt",
+      "texts/nltk/state_union/1975-Ford.txt",
+      "texts/nltk/state_union/1976-Ford.txt",
+      "texts/nltk/state_union/1977-Ford.txt",
+      "texts/nltk/state_union/1978-Carter.txt",
+      "texts/nltk/state_union/1979-Carter.txt",
+      "texts/nltk/state_union/1980-Carter.txt",
+      "texts/nltk/state_union/1981-Reagan.txt",
+      "texts/nltk/state_union/1982-Reagan.txt",
+      "texts/nltk/state_union/1983-Reagan.txt",
+      "texts/nltk/state_union/1984-Reagan.txt",
+      "texts/nltk/state_union/1985-Reagan.txt",
+      "texts/nltk/state_union/1986-Reagan.txt",
+      "texts/nltk/state_union/1987-Reagan.txt",
+      "texts/nltk/state_union/1988-Reagan.txt",
+      "texts/nltk/state_union/1989-Bush.txt",
+      "texts/nltk/state_union/1990-Bush.txt",
+      "texts/nltk/state_union/1991-Bush-1.txt",
+      "texts/nltk/state_union/1991-Bush-2.txt",
+      "texts/nltk/state_union/1992-Bush.txt",
+      "texts/nltk/state_union/1993-Clinton.txt",
+      "texts/nltk/state_union/1994-Clinton.txt",
+      "texts/nltk/state_union/1995-Clinton.txt",
+      "texts/nltk/state_union/1996-Clinton.txt",
+      "texts/nltk/state_union/1997-Clinton.txt",
+      "texts/nltk/state_union/1998-Clinton.txt",
+      "texts/nltk/state_union/1999-Clinton.txt",
+      "texts/nltk/state_union/2000-Clinton.txt",
+      "texts/nltk/state_union/2001-GWBush-1.txt",
+      "texts/nltk/state_union/2001-GWBush-2.txt",
+      "texts/nltk/state_union/2002-GWBush.txt",
+      "texts/nltk/state_union/2003-GWBush.txt",
+      "texts/nltk/state_union/2004-GWBush.txt",
+      "texts/nltk/state_union/2005-GWBush.txt",
+      "texts/nltk/state_union/2006-GWBush.txt"
+    ],
+    "webtext": [
+      "texts/nltk/webtext/firefox.txt",
+      "texts/nltk/webtext/grail.txt",
+      "texts/nltk/webtext/overheard.txt",
+      "texts/nltk/webtext/pirates.txt",
+      "texts/nltk/webtext/singles.txt",
+      "texts/nltk/webtext/wine.txt"
+    ],
+    "WikiText-2 Raw": [
+      "more/data/test.txt",
+      "more/data/validation.txt",
+      "more/data/train.txt"
+    ],
+    "WMT13 combined": [
+      "more/data/cs.txt",
+      "more/data/de.txt",
+      "more/data/en.txt",
+      "more/data/es.txt",
+      "more/data/fr.txt",
+      "more/data/ru.txt"
+    ],
+    "Brown": [
+      "more/data/brown-a",
+      "more/data/brown-b",
+      "more/data/brown-c",
+      "more/data/brown-d",
+      "more/data/brown-e",
+      "more/data/brown-f",
+      "more/data/brown-g",
+      "more/data/brown-h",
+      "more/data/brown-j",
+      "more/data/brown-k",
+      "more/data/brown-l",
+      "more/data/brown-m",
+      "more/data/brown-n",
+      "more/data/brown-p",
+      "more/data/brown-r"
+    ],
+    "Reuters": [
+      "more/data/reuters-training",
+      "more/data/reuters-test"
+    ],
+    "Cornell": [
+      "more/data/movie-pos",
+      "more/data/movie-neg"
+    ],
+    "Pizza & Chili": [
+      "more/data/english.50MB"
+    ]
+  },
+  "bins": {
+    "../../../kanzi/kanzi": "f6ee3ea3230173e9cb142a87f6f9f1feec3d2e5e2760e322423e24b1bc6cb19a",
+    "../../../bsc/bsc": "3049b54037a485771d83e7d1b1fc3e896661071b2c265995575bf367082d08d2",
+    "bzip2": "d79315822365de1560e1d9ab7862a50d6875ccdfa377fa1635bc14665909dbe2",
+    "../../../prose/full/7zz": "56cf8eb2fdc6f9c0ac5d7a3cd238505814ac8ed6b88a7c64a7e3256036252c60",
+    "xz": "2f4914fe7d39269b0baf8ea3b4e3045c7496b9a607a0903605cd28275d608ba6",
+    "../../../zstream": "27b547e3fecd0b7bf8f52bf0e02122a152b95c6ddb067fc2e875c77b8b33f0ee",
+    "../../../prose/hp": "a694a201793eeecd6c79391c1cacccb6f8e62cc3ae449165f891157f956ed81e",
+    "wide/m03-build/bsc-m03": "f13c14de80a3f97f9e108caa9ae2386401b5090293ec050b0117bad3e0c1dc20",
+    "brotli": "ff1c3ef8df5ce0fab17d906a8f34fe2746acf352c4edfbf6661367bfd800e650",
+    "../../../prose/wrt": "9fcdc9b552ce93e6728d77f56457204b8452a86b6d77f16541c8d5b0c415cbef",
+    "../../../ppm": "7cdf9998206d78eb8fc147800a5164546831cbc9a9f81d4a2b08b9a6475487e8",
+    "gzip": "9af5160e41fad1daebe6d9a6afe2cedd06190627fb68ecab5b5244da2f373649",
+    "../../../prose/lpaq8e": "1330e7d55f3490cd20e7dbba351bcf8ed2b91b5a97ac6ad4444413c214cb5b69",
+    "../../../bzip3/bzip3": "ccbd5161c281213e4f15afb484ad0e74228aa739d253f3c62274b343f599dc57",
+    "../../../prose/full/pxbuild/paq8px": "5c5ce44bb835706cac0b541d5475764ea9946b04b190d3d7be2c5c6dc7b228a7",
+    "zstd": "aff8169fb421bb925fb16c44a7e0143fa2c7a941dc45cce76b15062a2ce54917",
+    "lz4": "b7dccdc84a76f0359c26c67393a6d50b4b073f8bf85078dca7ccf877502b00e5",
+    "../../../prose/full/mcm/mcm": "1ef86807cffd30efe7cfc27411417699404fe253177b558e295f2bb4d24b1f89",
+    "../../../../.tools/cm/cmix/cmix": "a1aa93967d9d85ec5bd08224a02d5c330bc1983f03bcffe006fe82194baf575d"
+  }
+}

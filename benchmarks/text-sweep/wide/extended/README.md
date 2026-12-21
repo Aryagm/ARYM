@@ -1,0 +1,5 @@
+# Additional text screening
+
+Only the two new codecs ran. Original scores remain in ../scores.csv. One CLI pass per new level across the same 196 inputs, with byte comparison outside timers, up to four threads and a 120 s limit per level. Reported values are geometric means of 15 collection ratios and round-trip throughputs. CLI timing includes startup and file I/O. Timing sessions differ.
+
+From the parent directory, clone conor42/fast-lzma2 into fl2 (967306d39daacf9a14ad923c86fa7f9c4552b59b) and richgel999/lzham_codec into ham (d379b1f9121e2197881c61cfc4713c78848bdfe7). Apply ham-mac.patch from within ham using git apply ../ham-mac.patch. Changes replace x86 pause and debug trap and a removed libc++ trait. Run bash buildextra.sh and python3 extra.py in the original workspace to regenerate additional.csv. The wrapper stores a four-byte original length, counted in size. LZHAM uses the smallest power of two covering the input, bounded to 32 KiB–16 MiB, and three helper threads. Fast-LZMA2 uses the four-thread memory API. Run python3 extend.py then python3 extended/pareto.py to refresh the merged table and plots.

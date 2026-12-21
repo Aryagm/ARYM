@@ -1,0 +1,1509 @@
+method,group,status,elapsed
+7zPPMd8,inaugural,ok,0.6000465830002213
+7zPPMd8,Canterbury,ok,0.18427900000096997
+7zPPMd8,webtext,ok,0.25078700000449317
+7zPPMd8,Calgary,ok,0.29176662499958184
+7zPPMd8,state_union,ok,0.6674688750063069
+7zPPMd8,WMT13 combined,ok,0.3104497079984867
+7zPPMd8,Gutenberg novels,ok,1.036615459001041
+7zPPMd8,Brown,ok,0.8703681670012884
+7zPPMd8,Canterbury Large,ok,0.5475649580039317
+7zPPMd8,Cornell,ok,1.2538487920028274
+7zPPMd8,Reuters,ok,1.2475937499984866
+7zPPMd8,Silesia Dickens,ok,2.0230941670015454
+7zPPMd8,gutenberg,ok,1.5470855840030708
+7zPPMd8,WikiText-2 Raw,ok,2.113924583994958
+7zPPMd8,Pizza & Chili,ok,10.248395750000782
+7zPPMd6,inaugural,ok,0.5157070830027806
+7zPPMd6,Canterbury,ok,0.15357112499623327
+7zPPMd6,webtext,ok,0.2285087919954094
+7zPPMd6,Calgary,ok,0.2700182499975199
+7zPPMd6,state_union,ok,0.731419708004978
+7zPPMd6,WMT13 combined,ok,0.27339612500509247
+7zPPMd6,Gutenberg novels,ok,0.49280770900077187
+7zPPMd6,Brown,ok,0.6672618339944165
+7zPPMd6,Canterbury Large,ok,0.4004207079997286
+7zPPMd6,Cornell,ok,0.6420502089968068
+7zPPMd6,Reuters,ok,0.7200162500012084
+7zPPMd6,Silesia Dickens,ok,0.8159615830008988
+7zPPMd6,gutenberg,ok,1.113700333997258
+7zPPMd6,WikiText-2 Raw,ok,1.1179802080005175
+7zPPMd6,Pizza & Chili,ok,5.571690041993861
+PPMd10,inaugural,ok,0.5078364159999182
+PPMd10,Canterbury,ok,0.21996995799418073
+PPMd10,webtext,ok,0.29623637499753386
+PPMd10,Calgary,ok,0.36616045799746644
+PPMd10,state_union,ok,0.6456801250024
+PPMd10,WMT13 combined,ok,0.39775312499841675
+PPMd10,Gutenberg novels,ok,1.061505291996582
+PPMd10,Brown,ok,1.0805337079946185
+PPMd10,Canterbury Large,ok,0.9237368750036694
+PPMd10,Cornell,ok,1.9599512919958215
+PPMd10,Reuters,ok,1.7551903750063502
+PPMd10,Silesia Dickens,ok,2.781295749999117
+PPMd10,gutenberg,ok,2.189935375005007
+PPMd10,WikiText-2 Raw,ok,3.2437995829968713
+PPMd10,Pizza & Chili,ok,12.70411570899887
+PPMd12,inaugural,ok,0.42523295800492633
+PPMd12,Canterbury,ok,0.21240083299926482
+PPMd12,webtext,ok,0.35462258299958194
+PPMd12,Calgary,ok,0.3899982080038171
+PPMd12,state_union,ok,0.7477787079988047
+PPMd12,WMT13 combined,ok,0.4119061250021332
+PPMd12,Gutenberg novels,ok,1.1823968329990748
+PPMd12,Brown,ok,1.178459542003111
+PPMd12,Canterbury Large,ok,0.9537997500010533
+PPMd12,Cornell,ok,1.8089006250011153
+PPMd12,Reuters,ok,1.8809647089947248
+PPMd12,Silesia Dickens,ok,2.773155124996265
+PPMd12,gutenberg,ok,2.468284082999162
+PPMd12,WikiText-2 Raw,ok,2.9796294999978272
+PPMd12,Pizza & Chili,ok,14.437166416995751
+PPMd7,inaugural,ok,0.5308658329959144
+PPMd7,Canterbury,ok,0.2077219580023666
+PPMd7,webtext,ok,0.27747599999565864
+PPMd7,Calgary,ok,0.38968766699690605
+PPMd7,state_union,ok,0.7526655420006136
+PPMd7,WMT13 combined,ok,0.428388416999951
+PPMd7,Gutenberg novels,ok,1.0354666659986833
+PPMd7,Brown,ok,1.0121952499976032
+PPMd7,Canterbury Large,ok,0.6884484160036664
+PPMd7,Cornell,ok,1.0519074169933447
+PPMd7,Reuters,ok,1.140490249999857
+PPMd7,Silesia Dickens,ok,2.034680417003983
+PPMd7,gutenberg,ok,1.9283652919984888
+PPMd7,WikiText-2 Raw,ok,2.679538999997021
+PPMd7,Pizza & Chili,ok,11.637597708002431
+bzip3,inaugural,ok,0.9184294170045177
+bzip3,Canterbury,ok,0.19153341699711746
+bzip3,webtext,ok,0.28847379199578427
+bzip3,Calgary,ok,0.36343137500080047
+bzip3,state_union,ok,1.1855405000023893
+bzip3,WMT13 combined,ok,0.37948512499860954
+bzip3,Gutenberg novels,ok,0.7350372920045629
+bzip3,Brown,ok,0.9481866659989464
+bzip3,Canterbury Large,ok,0.7659987500010175
+bzip3,Cornell,ok,1.0679487079978571
+bzip3,Reuters,ok,1.1081506659975275
+bzip3,Silesia Dickens,ok,1.5008971249990282
+bzip3,gutenberg,ok,1.687415583000984
+bzip3,WikiText-2 Raw,ok,1.8481348749992321
+bzip3,Pizza & Chili,ok,5.52204866700049
+Kanzi8auto,inaugural,ok,0.7426024169981247
+Kanzi8auto,Canterbury,ok,0.11879195799701847
+Kanzi8auto,webtext,ok,0.17566816700127674
+Kanzi8auto,Calgary,ok,0.22728595900116488
+Kanzi8auto,state_union,ok,0.8694177910001599
+Kanzi8auto,WMT13 combined,ok,0.23865520900289994
+Kanzi8auto,Gutenberg novels,ok,0.42189541699917754
+Kanzi8auto,Brown,ok,0.5402698329999112
+Kanzi8auto,Canterbury Large,ok,0.3599001250040601
+Kanzi8auto,Cornell,ok,0.48563350000040373
+Kanzi8auto,Reuters,ok,0.5932404170016525
+Kanzi8auto,Silesia Dickens,ok,0.7191381669981638
+Kanzi8auto,gutenberg,ok,0.930128040999989
+Kanzi8auto,WikiText-2 Raw,ok,0.9005183749977732
+Kanzi8auto,Pizza & Chili,ok,3.7093668749948847
+Kanzi9auto,inaugural,ok,1.168359249997593
+Kanzi9auto,Canterbury,ok,0.18913783299649367
+Kanzi9auto,webtext,ok,0.2748850419957307
+Kanzi9auto,Calgary,ok,0.366749417000392
+Kanzi9auto,state_union,ok,1.3592815000010887
+Kanzi9auto,WMT13 combined,ok,0.3765189999976428
+Kanzi9auto,Gutenberg novels,ok,0.6499260000055074
+Kanzi9auto,Brown,ok,0.8979981250013225
+Kanzi9auto,Canterbury Large,ok,0.6625882500011357
+Kanzi9auto,Cornell,ok,0.7491817909976817
+Kanzi9auto,Reuters,ok,1.0167826670003706
+Kanzi9auto,Silesia Dickens,ok,1.1104707500053337
+Kanzi9auto,gutenberg,ok,1.5061418750046869
+Kanzi9auto,WikiText-2 Raw,ok,1.4549928330015973
+Kanzi9auto,Pizza & Chili,ok,5.098822917003417
+Kanzi9,inaugural,ok,5.271965792002447
+Kanzi9,Canterbury,ok,0.8762480410005082
+Kanzi9,webtext,ok,1.1678627919973223
+Kanzi9,Calgary,ok,1.4253336670008139
+Kanzi9,state_union,ok,6.213460874998418
+Kanzi9,WMT13 combined,ok,1.360762500000419
+Kanzi9,Gutenberg novels,ok,2.129311292002967
+Kanzi9,Brown,ok,3.2644064170017373
+Kanzi9,Canterbury Large,ok,2.0651191669967375
+Kanzi9,Cornell,ok,2.5570769579935586
+Kanzi9,Reuters,ok,2.676016625002376
+Kanzi9,Silesia Dickens,ok,3.0911642080027377
+Kanzi9,gutenberg,ok,5.419726000000082
+Kanzi9,WikiText-2 Raw,ok,4.100380374999077
+Kanzi9,Pizza & Chili,ok,10.733605207999062
+7zPPMd10,inaugural,ok,0.5695366669970099
+7zPPMd10,Canterbury,ok,0.1802354169994942
+7zPPMd10,webtext,ok,0.306786416003888
+7zPPMd10,Calgary,ok,0.36245475000032457
+7zPPMd10,state_union,ok,0.7722517079964746
+7zPPMd10,WMT13 combined,ok,0.37599979199876543
+7zPPMd10,Gutenberg novels,ok,1.0513174160005292
+7zPPMd10,Brown,ok,0.9657542080021813
+7zPPMd10,Canterbury Large,ok,0.6707204159974935
+7zPPMd10,Cornell,ok,1.2012021249975078
+7zPPMd10,Reuters,ok,1.5814919590047793
+7zPPMd10,Silesia Dickens,ok,2.5343026659975294
+7zPPMd10,gutenberg,ok,1.8274359159986489
+7zPPMd10,WikiText-2 Raw,ok,2.7254143330064835
+7zPPMd10,Pizza & Chili,ok,11.77874137499748
+7zPPMd12,inaugural,ok,0.5620028330013156
+7zPPMd12,Canterbury,ok,0.18301350000547245
+7zPPMd12,webtext,ok,0.2690712080002413
+7zPPMd12,Calgary,ok,0.3267044999956852
+7zPPMd12,state_union,ok,0.8103005000011763
+7zPPMd12,WMT13 combined,ok,0.34836937499494525
+7zPPMd12,Gutenberg novels,ok,1.1682447079947451
+7zPPMd12,Brown,ok,0.9377146250044461
+7zPPMd12,Canterbury Large,ok,0.8189588749955874
+7zPPMd12,Cornell,ok,1.365336250004475
+7zPPMd12,Reuters,ok,1.463842332996137
+7zPPMd12,Silesia Dickens,ok,2.239849249999679
+7zPPMd12,gutenberg,ok,2.072692999994615
+7zPPMd12,WikiText-2 Raw,ok,2.8628022499979124
+7zPPMd12,Pizza & Chili,ok,12.730866249999963
+7zPPMd7,inaugural,ok,0.5243432080023922
+7zPPMd7,Canterbury,ok,0.16798620800545905
+7zPPMd7,webtext,ok,0.22070695800357498
+7zPPMd7,Calgary,ok,0.29071549999935087
+7zPPMd7,state_union,ok,0.7074242910020985
+7zPPMd7,WMT13 combined,ok,0.2888151669976651
+7zPPMd7,Gutenberg novels,ok,0.7441966250044061
+7zPPMd7,Brown,ok,0.8416004169994267
+7zPPMd7,Canterbury Large,ok,0.564256874997227
+7zPPMd7,Cornell,ok,0.9645537499964121
+7zPPMd7,Reuters,ok,0.9696167090005474
+7zPPMd7,Silesia Dickens,ok,1.3412453749988344
+7zPPMd7,gutenberg,ok,1.31622575000074
+7zPPMd7,WikiText-2 Raw,ok,1.6015250420023222
+7zPPMd7,Pizza & Chili,ok,7.6978902089977055
+bzip3-4,inaugural,ok,0.8929625420059892
+bzip3-4,Canterbury,ok,0.20685683299961966
+bzip3-4,webtext,ok,0.2968592079996597
+bzip3-4,Calgary,ok,0.3756891670054756
+bzip3-4,state_union,ok,1.1453324160029297
+bzip3-4,WMT13 combined,ok,0.3660188330031815
+bzip3-4,Gutenberg novels,ok,0.7428346669985331
+bzip3-4,Brown,ok,0.9130065829958767
+bzip3-4,Canterbury Large,ok,0.7753292080014944
+bzip3-4,Cornell,ok,0.9433510000017122
+bzip3-4,Reuters,ok,0.7610377919991151
+bzip3-4,Silesia Dickens,ok,0.644837790998281
+bzip3-4,gutenberg,ok,1.6995598749999772
+bzip3-4,WikiText-2 Raw,ok,0.9647523750027176
+bzip3-4,Pizza & Chili,ok,2.121432374995493
+Kanzi7-1M,inaugural,ok,0.43444895900029223
+Kanzi7-1M,Canterbury,ok,0.0869357499977923
+Kanzi7-1M,webtext,ok,0.13794558299559867
+Kanzi7-1M,Calgary,ok,0.17352766700059874
+Kanzi7-1M,state_union,ok,0.5228255420006462
+Kanzi7-1M,WMT13 combined,ok,0.18014349999430124
+Kanzi7-1M,Gutenberg novels,ok,0.12339879100181861
+Kanzi7-1M,Brown,ok,0.428783832998306
+Kanzi7-1M,Canterbury Large,ok,0.1109709170050337
+Kanzi7-1M,Cornell,ok,0.12760504199832212
+Kanzi7-1M,Reuters,ok,0.18119437499990454
+Kanzi7-1M,Silesia Dickens,ok,0.17653204200178152
+Kanzi7-1M,gutenberg,ok,0.5902970000024652
+Kanzi7-1M,WikiText-2 Raw,ok,0.29843479199917056
+Kanzi7-1M,Pizza & Chili,ok,0.7285234999944805
+Kanzi6-1M,inaugural,ok,0.42257683299976634
+Kanzi6-1M,Canterbury,ok,0.0707762919992092
+Kanzi6-1M,webtext,ok,0.10474262500065379
+Kanzi6-1M,Calgary,ok,0.13474716699420242
+Kanzi6-1M,state_union,ok,0.49204179200023646
+Kanzi6-1M,WMT13 combined,ok,0.1419820829978562
+Kanzi6-1M,Gutenberg novels,ok,0.09489833399857162
+Kanzi6-1M,Brown,ok,0.33046416700381087
+Kanzi6-1M,Canterbury Large,ok,0.08505345799494535
+Kanzi6-1M,Cornell,ok,0.09676037499593804
+Kanzi6-1M,Reuters,ok,0.12903012499737088
+Kanzi6-1M,Silesia Dickens,ok,0.12438683299842523
+Kanzi6-1M,gutenberg,ok,0.43182412500027567
+Kanzi6-1M,WikiText-2 Raw,ok,0.2162142919987673
+Kanzi6-1M,Pizza & Chili,ok,0.5219196660036687
+Kanzi7-4M,inaugural,ok,0.4410930419981014
+Kanzi7-4M,Canterbury,ok,0.08801283400680404
+Kanzi7-4M,webtext,ok,0.1307299999971292
+Kanzi7-4M,Calgary,ok,0.17466487500496441
+Kanzi7-4M,state_union,ok,0.6247446659981506
+Kanzi7-4M,WMT13 combined,ok,0.1896639580008923
+Kanzi7-4M,Gutenberg novels,ok,0.316270874995098
+Kanzi7-4M,Brown,ok,0.43947587499860674
+Kanzi7-4M,Canterbury Large,ok,0.285206874999858
+Kanzi7-4M,Cornell,ok,0.39133187499828637
+Kanzi7-4M,Reuters,ok,0.33830970900453394
+Kanzi7-4M,Silesia Dickens,ok,0.22569050000311108
+Kanzi7-4M,gutenberg,ok,0.7362359170001582
+Kanzi7-4M,WikiText-2 Raw,ok,0.3656604999996489
+Kanzi7-4M,Pizza & Chili,ok,0.6463770829941495
+Kanzi6-4M,inaugural,ok,0.4189647090024664
+Kanzi6-4M,Canterbury,ok,0.0686567919983645
+Kanzi6-4M,webtext,ok,0.10705420799786225
+Kanzi6-4M,Calgary,ok,0.13637991699943086
+Kanzi6-4M,state_union,ok,0.5085786250056117
+Kanzi6-4M,WMT13 combined,ok,0.14032783400034532
+Kanzi6-4M,Gutenberg novels,ok,0.22746720899885986
+Kanzi6-4M,Brown,ok,0.33032854100019904
+Kanzi6-4M,Canterbury Large,ok,0.2096173340032692
+Kanzi6-4M,Cornell,ok,0.2735903330030851
+Kanzi6-4M,Reuters,ok,0.23112795800261665
+Kanzi6-4M,Silesia Dickens,ok,0.15945174999797018
+Kanzi6-4M,gutenberg,ok,0.5292513749955106
+Kanzi6-4M,WikiText-2 Raw,ok,0.26578479100135155
+Kanzi6-4M,Pizza & Chili,ok,0.4949108750006417
+brotli9,inaugural,ok,0.5034651669993764
+brotli9,Canterbury,ok,0.07272562499565538
+brotli9,webtext,ok,0.12289450000389479
+brotli9,Calgary,ok,0.15072395800234517
+brotli9,state_union,ok,0.5881506250007078
+brotli9,WMT13 combined,ok,0.14866349999647355
+brotli9,Gutenberg novels,ok,0.3572675000032177
+brotli9,Brown,ok,0.3600583329971414
+brotli9,Canterbury Large,ok,0.27568495799641823
+brotli9,Cornell,ok,0.42218579199834494
+brotli9,Reuters,ok,0.43614558300032513
+brotli9,Silesia Dickens,ok,0.6873016669997014
+brotli9,gutenberg,ok,0.6489389170019422
+brotli9,WikiText-2 Raw,ok,0.824177750000672
+brotli9,Pizza & Chili,ok,3.3796212499946705
+brotli10,inaugural,ok,0.5884425409967662
+brotli10,Canterbury,ok,0.43333537499711383
+brotli10,webtext,ok,0.6243503340010648
+brotli10,Calgary,ok,0.8182791670042207
+brotli10,state_union,ok,1.030919917000574
+brotli10,WMT13 combined,ok,0.9997534580033971
+brotli10,Gutenberg novels,ok,2.705106417000934
+brotli10,Brown,ok,2.3988808750000317
+brotli10,Canterbury Large,ok,2.548137707999558
+brotli10,Cornell,ok,3.492688083999383
+brotli10,Reuters,ok,3.682002540997928
+brotli10,Silesia Dickens,ok,5.8458928749969346
+brotli10,gutenberg,ok,4.795032333000563
+brotli10,WikiText-2 Raw,ok,7.083964457997354
+brotli10,Pizza & Chili,ok,28.3762641659996
+brotli11,inaugural,ok,1.0664696250023553
+brotli11,Canterbury,ok,1.073639041002025
+brotli11,webtext,ok,1.6166566669999156
+brotli11,Calgary,ok,2.048062750000099
+brotli11,state_union,ok,2.15219829200214
+brotli11,WMT13 combined,ok,2.5504626670008292
+brotli11,Gutenberg novels,ok,6.405711250001332
+brotli11,Brown,ok,6.2089275420003105
+brotli11,Canterbury Large,ok,6.964346334003494
+brotli11,Cornell,ok,7.972681499995815
+brotli11,Reuters,ok,9.205656541998906
+brotli11,Silesia Dickens,ok,11.2722145000007
+brotli11,gutenberg,ok,11.567375625003478
+brotli11,WikiText-2 Raw,ok,14.832228125000256
+brotli11,Pizza & Chili,time cap,35.07537908299855
+xz6,inaugural,ok,0.6706037499970989
+xz6,Canterbury,ok,0.2955198339986964
+xz6,webtext,ok,0.3668612920009764
+xz6,Calgary,ok,0.45157108399871504
+xz6,state_union,ok,0.8454850420021103
+xz6,WMT13 combined,ok,0.4911308340015239
+xz6,Gutenberg novels,ok,1.6346422089991393
+xz6,Brown,ok,1.2164630420011235
+xz6,Canterbury Large,ok,1.3512155419957708
+xz6,Cornell,ok,2.264150041999528
+xz6,Reuters,ok,2.4295665840036236
+xz6,Silesia Dickens,ok,3.739068708004197
+xz6,gutenberg,ok,2.7574757909969776
+xz6,WikiText-2 Raw,ok,4.232525084000372
+xz6,Pizza & Chili,ok,19.80948245900072
+xz9e,inaugural,ok,0.5940273750020424
+xz9e,Canterbury,ok,0.24324404199433047
+xz9e,webtext,ok,0.3577221669984283
+xz9e,Calgary,ok,0.4550714170036372
+xz9e,state_union,ok,0.8464433330009342
+xz9e,WMT13 combined,ok,0.4968034580015228
+xz9e,Gutenberg novels,ok,2.517830333003076
+xz9e,Brown,ok,2.164778083002602
+xz9e,Canterbury Large,ok,4.16686650000338
+xz9e,Cornell,ok,6.197208540994325
+xz9e,Reuters,ok,9.075718750005763
+xz9e,Silesia Dickens,time cap,0.40552308299811557
+xz9e,gutenberg,time cap,1.33346829200309
+xz9e,WikiText-2 Raw,time cap,0.6839588330039987
+xz9e,Pizza & Chili,time cap,1.9644172499974957
+7zLZMA1,inaugural,ok,0.4497102499954053
+7zLZMA1,Canterbury,ok,0.0674057090000133
+7zLZMA1,webtext,ok,0.09714825000264682
+7zLZMA1,Calgary,ok,0.13275791699561523
+7zLZMA1,state_union,ok,0.5293241660037893
+7zLZMA1,WMT13 combined,ok,0.13286266700015403
+7zLZMA1,Gutenberg novels,ok,0.09919266699580476
+7zLZMA1,Brown,ok,0.34698566700535594
+7zLZMA1,Canterbury Large,ok,0.07945637500233715
+7zLZMA1,Cornell,ok,0.10915833299804945
+7zLZMA1,Reuters,ok,0.12345608299801825
+7zLZMA1,Silesia Dickens,ok,0.12324658400029875
+7zLZMA1,gutenberg,ok,0.4450309579988243
+7zLZMA1,WikiText-2 Raw,ok,0.18698216600023443
+7zLZMA1,Pizza & Chili,ok,0.4547603329992853
+7zLZMA5,inaugural,ok,0.4825209589980659
+7zLZMA5,Canterbury,ok,0.12252100000478094
+7zLZMA5,webtext,ok,0.18857795800431632
+7zLZMA5,Calgary,ok,0.22370912499900442
+7zLZMA5,state_union,ok,0.6842277080068015
+7zLZMA5,WMT13 combined,ok,0.26375391699548345
+7zLZMA5,Gutenberg novels,time cap,0.3193993329987279
+7zLZMA5,Brown,ok,0.6319345420051832
+7zLZMA5,Canterbury Large,time cap,0.2596640830015531
+7zLZMA5,Cornell,time cap,0.3629942499974277
+7zLZMA5,Reuters,time cap,0.4040490420011338
+7zLZMA5,Silesia Dickens,time cap,0.40704204199573724
+7zLZMA5,gutenberg,time cap,1.3334499999982654
+7zLZMA5,WikiText-2 Raw,time cap,0.6845500830022502
+7zLZMA5,Pizza & Chili,time cap,1.9632258339988766
+7zLZMA9,inaugural,ok,0.496644250000827
+7zLZMA9,Canterbury,ok,0.12364262499613687
+7zLZMA9,webtext,ok,0.19129599999723723
+7zLZMA9,Calgary,ok,0.22570175000146264
+7zLZMA9,state_union,ok,0.6278754169979948
+7zLZMA9,WMT13 combined,ok,0.2625469170016004
+7zLZMA9,Gutenberg novels,time cap,0.3202372079977067
+7zLZMA9,Brown,ok,0.678774500003783
+7zLZMA9,Canterbury Large,time cap,0.2608883339999011
+7zLZMA9,Cornell,time cap,0.3606576660022256
+7zLZMA9,Reuters,time cap,0.4037926249948214
+7zLZMA9,Silesia Dickens,time cap,0.4047409170016181
+7zLZMA9,gutenberg,time cap,1.332174249997479
+7zLZMA9,WikiText-2 Raw,time cap,0.6840472499970929
+7zLZMA9,Pizza & Chili,time cap,1.9641700000065612
+BSC0-64,Pizza & Chili,ok,0.5997593340071035
+BSC0p-64,Pizza & Chili,ok,0.66543300000194
+BSC1-64,Pizza & Chili,ok,0.7057070419978118
+BSC1p-64,Pizza & Chili,ok,0.7676966669969261
+BSC2-64,Pizza & Chili,ok,0.9113842919978197
+BSC2p-64,Pizza & Chili,ok,0.9363423750037327
+Kanzi-TPAQ,inaugural,time cap,0.9616841250026482
+Kanzi-TPAQ,Canterbury,time cap,0.22139158400386805
+Kanzi-TPAQ,webtext,time cap,0.29342333399836207
+Kanzi-TPAQ,Calgary,time cap,0.4276243750064168
+Kanzi-TPAQ,state_union,time cap,1.4094764170004055
+Kanzi-TPAQ,WMT13 combined,time cap,0.605100417000358
+Kanzi-TPAQ,Gutenberg novels,time cap,0.31929666599899065
+Kanzi-TPAQ,Brown,time cap,1.2367913329944713
+Kanzi-TPAQ,Canterbury Large,time cap,0.2620903329952853
+Kanzi-TPAQ,Cornell,time cap,0.3635061669992865
+Kanzi-TPAQ,Reuters,time cap,0.4051854999997886
+Kanzi-TPAQ,Silesia Dickens,time cap,0.40924066599836806
+Kanzi-TPAQ,gutenberg,time cap,1.3349953340002685
+Kanzi-TPAQ,WikiText-2 Raw,time cap,0.6858628750051139
+Kanzi-TPAQ,Pizza & Chili,time cap,1.969281999998202
+Kanzi-TPAQX,inaugural,time cap,0.9602054169954499
+Kanzi-TPAQX,Canterbury,time cap,0.21130312499735737
+Kanzi-TPAQX,webtext,time cap,0.296306000003824
+Kanzi-TPAQX,Calgary,time cap,0.4266310829989379
+Kanzi-TPAQX,state_union,time cap,1.3998202080038027
+Kanzi-TPAQX,WMT13 combined,time cap,0.605523334001191
+Kanzi-TPAQX,Gutenberg novels,time cap,0.3252740839961916
+Kanzi-TPAQX,Brown,time cap,1.2350824590030243
+Kanzi-TPAQX,Canterbury Large,time cap,0.2645217079989379
+Kanzi-TPAQX,Cornell,time cap,0.3659374580020085
+Kanzi-TPAQX,Reuters,time cap,0.4158831669992651
+Kanzi-TPAQX,Silesia Dickens,time cap,0.42392429100436857
+Kanzi-TPAQX,gutenberg,time cap,1.3378978339969763
+Kanzi-TPAQX,WikiText-2 Raw,time cap,0.698696250001376
+Kanzi-TPAQX,Pizza & Chili,time cap,1.9974576249951497
+Kanzi1,inaugural,ok,0.39921520899952156
+Kanzi1,Canterbury,ok,0.03404583300289232
+Kanzi1,webtext,ok,0.05296258300222689
+Kanzi1,Calgary,ok,0.07305141699907836
+Kanzi1,state_union,ok,0.43133279199537355
+Kanzi1,WMT13 combined,ok,0.04800762500235578
+Kanzi1,Gutenberg novels,ok,0.04090716600330779
+Kanzi1,Brown,ok,0.12962383400008548
+Kanzi1,Canterbury Large,ok,0.03710591699928045
+Kanzi1,Cornell,ok,0.04964216599910287
+Kanzi1,Reuters,ok,0.04235629199683899
+Kanzi1,Silesia Dickens,ok,0.03193283399741631
+Kanzi1,gutenberg,ok,0.19612662500003353
+Kanzi1,WikiText-2 Raw,ok,0.07629279100365238
+Kanzi1,Pizza & Chili,ok,0.11113974999898346
+Kanzi2,inaugural,ok,0.37054629100020975
+Kanzi2,Canterbury,ok,0.03331975000037346
+Kanzi2,webtext,ok,0.04530533400247805
+Kanzi2,Calgary,ok,0.067908000004536
+Kanzi2,state_union,ok,0.4209673750010552
+Kanzi2,WMT13 combined,ok,0.050138917002186645
+Kanzi2,Gutenberg novels,ok,0.049874833996000234
+Kanzi2,Brown,ok,0.1307951669950853
+Kanzi2,Canterbury Large,ok,0.049237249993893784
+Kanzi2,Cornell,ok,0.06808854100381723
+Kanzi2,Reuters,ok,0.06000445900281193
+Kanzi2,Silesia Dickens,ok,0.03873595799814211
+Kanzi2,gutenberg,ok,0.20517158399889013
+Kanzi2,WikiText-2 Raw,ok,0.06754833399463678
+Kanzi2,Pizza & Chili,ok,0.10378920900257071
+Kanzi3,inaugural,ok,0.39728466600354295
+Kanzi3,Canterbury,ok,0.0384999589950894
+Kanzi3,webtext,ok,0.06129887499992037
+Kanzi3,Calgary,ok,0.0837641670004814
+Kanzi3,state_union,ok,0.4776815000004717
+Kanzi3,WMT13 combined,ok,0.0693494999941322
+Kanzi3,Gutenberg novels,ok,0.07965787500143051
+Kanzi3,Brown,ok,0.16642987500381423
+Kanzi3,Canterbury Large,ok,0.07088166599714896
+Kanzi3,Cornell,ok,0.08714112500456395
+Kanzi3,Reuters,ok,0.07920987499528565
+Kanzi3,Silesia Dickens,ok,0.0549971660002484
+Kanzi3,gutenberg,ok,0.23658537499431986
+Kanzi3,WikiText-2 Raw,ok,0.0936083749984391
+Kanzi3,Pizza & Chili,ok,0.15823883400298655
+Kanzi4,inaugural,ok,0.4801047090004431
+Kanzi4,Canterbury,ok,0.04789425000490155
+Kanzi4,webtext,ok,0.07578383300278801
+Kanzi4,Calgary,ok,0.1018282500008354
+Kanzi4,state_union,ok,0.5231084580009338
+Kanzi4,WMT13 combined,ok,0.08319658300024457
+Kanzi4,Gutenberg novels,ok,0.09738691699749324
+Kanzi4,Brown,ok,0.1897887079976499
+Kanzi4,Canterbury Large,ok,0.09219258299708599
+Kanzi4,Cornell,ok,0.11182862499845214
+Kanzi4,Reuters,ok,0.10487774999637622
+Kanzi4,Silesia Dickens,ok,0.06926366699917708
+Kanzi4,gutenberg,ok,0.3197738750022836
+Kanzi4,WikiText-2 Raw,ok,0.1196012910004356
+Kanzi4,Pizza & Chili,ok,0.19608716599759646
+Kanzi6auto1,Pizza & Chili,ok,1.5950624580000294
+Kanzi7auto1,Pizza & Chili,time cap,1.969039542003884
+Kanzi8-1M,inaugural,ok,0.9230802500023856
+Kanzi8-1M,Canterbury,time cap,0.20852887500223005
+Kanzi8-1M,webtext,time cap,0.29164391700032866
+Kanzi8-1M,Calgary,time cap,0.4238847909946344
+Kanzi8-1M,state_union,ok,1.183811542003241
+Kanzi8-1M,WMT13 combined,time cap,0.6045329589978792
+Kanzi8-1M,Gutenberg novels,time cap,0.3168732080011978
+Kanzi8-1M,Brown,time cap,1.2411177920002956
+Kanzi8-1M,Canterbury Large,time cap,0.26181366599485045
+Kanzi8-1M,Cornell,time cap,0.3647198750040843
+Kanzi8-1M,Reuters,time cap,0.4041453339959844
+Kanzi8-1M,Silesia Dickens,time cap,0.40616829200007487
+Kanzi8-1M,gutenberg,time cap,1.333778458996676
+Kanzi8-1M,WikiText-2 Raw,time cap,0.6861107919976348
+Kanzi8-1M,Pizza & Chili,time cap,1.9672340830002213
+Kanzi8-4M,inaugural,time cap,0.9757473339996068
+Kanzi8-4M,Canterbury,time cap,0.20804749999660999
+Kanzi8-4M,webtext,time cap,0.2927623330033384
+Kanzi8-4M,Calgary,time cap,0.42856091700377874
+Kanzi8-4M,state_union,time cap,1.4054380000015954
+Kanzi8-4M,WMT13 combined,time cap,0.6029352500045206
+Kanzi8-4M,Gutenberg novels,time cap,0.3209245420002844
+Kanzi8-4M,Brown,time cap,1.2367977500034613
+Kanzi8-4M,Canterbury Large,time cap,0.25866954200319014
+Kanzi8-4M,Cornell,time cap,0.36396154199610464
+Kanzi8-4M,Reuters,time cap,0.40374366699688835
+Kanzi8-4M,Silesia Dickens,time cap,0.40684408299421193
+Kanzi8-4M,gutenberg,time cap,1.3339746659985394
+Kanzi8-4M,WikiText-2 Raw,time cap,0.685918249997485
+Kanzi8-4M,Pizza & Chili,time cap,1.9684431249988847
+Kanzi8auto1,inaugural,ok,0.7314887909960817
+Kanzi8auto1,Canterbury,time cap,0.21624754200456664
+Kanzi8auto1,webtext,time cap,0.2930712079978548
+Kanzi8auto1,Calgary,time cap,0.42262954100442585
+Kanzi8auto1,state_union,ok,0.9704486249975162
+Kanzi8auto1,WMT13 combined,time cap,0.5994742499970016
+Kanzi8auto1,Gutenberg novels,time cap,0.31910454200260574
+Kanzi8auto1,Brown,time cap,1.2366541669980506
+Kanzi8auto1,Canterbury Large,time cap,0.26057229199795984
+Kanzi8auto1,Cornell,time cap,0.3611583750025602
+Kanzi8auto1,Reuters,time cap,0.40454283299914096
+Kanzi8auto1,Silesia Dickens,time cap,0.40411533300357405
+Kanzi8auto1,gutenberg,time cap,1.3323647090001032
+Kanzi8auto1,WikiText-2 Raw,time cap,0.6849950830001035
+Kanzi8auto1,Pizza & Chili,time cap,1.9655648749976535
+Kanzi9-1M,inaugural,time cap,0.9645624170007068
+Kanzi9-1M,Canterbury,time cap,0.2098092500018538
+Kanzi9-1M,webtext,time cap,0.29811229099868797
+Kanzi9-1M,Calgary,time cap,0.427395874998183
+Kanzi9-1M,state_union,time cap,1.4020290420012316
+Kanzi9-1M,WMT13 combined,time cap,0.6012785420025466
+Kanzi9-1M,Gutenberg novels,time cap,0.32492175000516
+Kanzi9-1M,Brown,time cap,1.2357863750003162
+Kanzi9-1M,Canterbury Large,time cap,0.2680918330006534
+Kanzi9-1M,Cornell,time cap,0.3710662909943494
+Kanzi9-1M,Reuters,time cap,0.410867042002792
+Kanzi9-1M,Silesia Dickens,time cap,0.41406904199538985
+Kanzi9-1M,gutenberg,time cap,1.3356730000014068
+Kanzi9-1M,WikiText-2 Raw,time cap,0.6906099170009838
+Kanzi9-1M,Pizza & Chili,time cap,1.9700153750018217
+Kanzi9-4M,inaugural,time cap,0.963055042004271
+Kanzi9-4M,Canterbury,time cap,0.2107648750024964
+Kanzi9-4M,webtext,time cap,0.29436195900052553
+Kanzi9-4M,Calgary,time cap,0.42628558299475117
+Kanzi9-4M,state_union,time cap,1.4020190419978462
+Kanzi9-4M,WMT13 combined,time cap,0.6039807920024032
+Kanzi9-4M,Gutenberg novels,time cap,0.32184670899732737
+Kanzi9-4M,Brown,time cap,1.236336707996088
+Kanzi9-4M,Canterbury Large,time cap,0.26515095899958396
+Kanzi9-4M,Cornell,time cap,0.36665129200264346
+Kanzi9-4M,Reuters,time cap,0.41192695799691137
+Kanzi9-4M,Silesia Dickens,time cap,0.4199500419999822
+Kanzi9-4M,gutenberg,time cap,1.344136375002563
+Kanzi9-4M,WikiText-2 Raw,time cap,0.7005173330035177
+Kanzi9-4M,Pizza & Chili,time cap,1.9940223339945078
+Kanzi9auto1,inaugural,time cap,0.9665595409969683
+Kanzi9auto1,Canterbury,time cap,0.20944549999694573
+Kanzi9auto1,webtext,time cap,0.2941266249981709
+Kanzi9auto1,Calgary,time cap,0.4246190839985502
+Kanzi9auto1,state_union,time cap,1.3982708330004243
+Kanzi9auto1,WMT13 combined,time cap,0.6020608329999959
+Kanzi9auto1,Gutenberg novels,time cap,0.32246820900036255
+Kanzi9auto1,Brown,time cap,1.2353833329980262
+Kanzi9auto1,Canterbury Large,time cap,0.26038004199654097
+Kanzi9auto1,Cornell,time cap,0.36263391700049397
+Kanzi9auto1,Reuters,time cap,0.4052167499976349
+Kanzi9auto1,Silesia Dickens,time cap,0.4090858749987092
+Kanzi9auto1,gutenberg,time cap,1.3344383330040728
+Kanzi9auto1,WikiText-2 Raw,time cap,0.6888613749979413
+Kanzi9auto1,Pizza & Chili,time cap,1.971406582997588
+PPMd4,inaugural,ok,0.4245736669981852
+PPMd4,Canterbury,ok,0.13965591699525248
+PPMd4,webtext,ok,0.21537816699856194
+PPMd4,Calgary,ok,0.29127400000288617
+PPMd4,state_union,ok,0.6450316670016036
+PPMd4,WMT13 combined,ok,0.28832470899942564
+PPMd4,Gutenberg novels,time cap,0.32668329200532753
+PPMd4,Brown,ok,0.7284444169999915
+PPMd4,Canterbury Large,time cap,0.257744124995952
+PPMd4,Cornell,time cap,0.3616658329992788
+PPMd4,Reuters,time cap,0.4024598749965662
+PPMd4,Silesia Dickens,time cap,0.40182933299365686
+PPMd4,gutenberg,ok,1.1861623339937069
+PPMd4,WikiText-2 Raw,time cap,0.6812305839994224
+PPMd4,Pizza & Chili,time cap,1.9624790829984704
+PPMd5,inaugural,ok,0.4757780419968185
+PPMd5,Canterbury,ok,0.17160070800309768
+PPMd5,webtext,ok,0.23045587499655085
+PPMd5,Calgary,ok,0.28548420799779706
+PPMd5,state_union,ok,0.6703609579999465
+PPMd5,WMT13 combined,ok,0.31725258300139103
+PPMd5,Gutenberg novels,time cap,0.31914337500347756
+PPMd5,Brown,ok,0.8576451249973616
+PPMd5,Canterbury Large,time cap,0.2607373339997139
+PPMd5,Cornell,time cap,0.36032804200658575
+PPMd5,Reuters,time cap,0.4042112500028452
+PPMd5,Silesia Dickens,time cap,0.4048750830042991
+PPMd5,gutenberg,time cap,1.3332006669952534
+PPMd5,WikiText-2 Raw,time cap,0.6832970830000704
+PPMd5,Pizza & Chili,time cap,1.9638932079978986
+brotli1,inaugural,ok,0.39933804199972656
+brotli1,Canterbury,ok,0.03144445799989626
+brotli1,webtext,ok,0.044854917003249284
+brotli1,Calgary,ok,0.06317554200359154
+brotli1,state_union,ok,0.3661665829931735
+brotli1,WMT13 combined,ok,0.04963829200278269
+brotli1,Gutenberg novels,ok,0.07071275000635069
+brotli1,Brown,ok,0.1703327499999432
+brotli1,Canterbury Large,ok,0.0493644999951357
+brotli1,Cornell,ok,0.06716654099727748
+brotli1,Reuters,ok,0.0704530419970979
+brotli1,Silesia Dickens,ok,0.07930991699686274
+brotli1,gutenberg,ok,0.18928766700264532
+brotli1,WikiText-2 Raw,ok,0.1088522499994724
+brotli1,Pizza & Chili,ok,0.3655528340023011
+brotli2,inaugural,ok,0.348375000001397
+brotli2,Canterbury,ok,0.03392916700249771
+brotli2,webtext,ok,0.05012945899943588
+brotli2,Calgary,ok,0.07140912499744445
+brotli2,state_union,ok,0.4150170000066282
+brotli2,WMT13 combined,ok,0.06366758300282527
+brotli2,Gutenberg novels,ok,0.07141595800203504
+brotli2,Brown,ok,0.15331475000130013
+brotli2,Canterbury Large,ok,0.06132570799672976
+brotli2,Cornell,ok,0.08469662500283448
+brotli2,Reuters,ok,0.08729045899963239
+brotli2,Silesia Dickens,ok,0.10088837499642977
+brotli2,gutenberg,ok,0.21307654200063553
+brotli2,WikiText-2 Raw,ok,0.13374262499564793
+brotli2,Pizza & Chili,ok,0.4148815000007744
+brotli3,inaugural,ok,0.3806402080008411
+brotli3,Canterbury,ok,0.03434370800096076
+brotli3,webtext,ok,0.05049887500354089
+brotli3,Calgary,ok,0.06862487499893177
+brotli3,state_union,ok,0.4296969999995781
+brotli3,WMT13 combined,ok,0.06842066699755378
+brotli3,Gutenberg novels,ok,0.08294049999676645
+brotli3,Brown,ok,0.16520850000233622
+brotli3,Canterbury Large,ok,0.06968475000030594
+brotli3,Cornell,ok,0.10313720900012413
+brotli3,Reuters,ok,0.10743041700334288
+brotli3,Silesia Dickens,ok,0.12067037499946309
+brotli3,gutenberg,ok,0.25347754099493613
+brotli3,WikiText-2 Raw,ok,0.162815290997969
+brotli3,Pizza & Chili,ok,0.46019220799644245
+brotli4,inaugural,ok,0.38141141700180015
+brotli4,Canterbury,ok,0.04043437499785796
+brotli4,webtext,ok,0.059044458001153544
+brotli4,Calgary,ok,0.08131575000152225
+brotli4,state_union,ok,0.38709454200579785
+brotli4,WMT13 combined,ok,0.0700179580016993
+brotli4,Gutenberg novels,ok,0.09296116699988488
+brotli4,Brown,ok,0.17395083400333533
+brotli4,Canterbury Large,ok,0.08230504200037103
+brotli4,Cornell,ok,0.1230632919978234
+brotli4,Reuters,ok,0.12824758399801794
+brotli4,Silesia Dickens,ok,0.17815308299759636
+brotli4,gutenberg,ok,0.29660908399819164
+brotli4,WikiText-2 Raw,ok,0.24601616700238083
+brotli4,Pizza & Chili,ok,0.5911847500028671
+brotli5,inaugural,ok,0.36819358299544547
+brotli5,Canterbury,ok,0.046858540998073295
+brotli5,webtext,ok,0.06727483300346648
+brotli5,Calgary,ok,0.09083054200164042
+brotli5,state_union,ok,0.4086045829972136
+brotli5,WMT13 combined,ok,0.08120074999897042
+brotli5,Gutenberg novels,ok,0.13230162500258302
+brotli5,Brown,ok,0.205313375001424
+brotli5,Canterbury Large,ok,0.1207659169958788
+brotli5,Cornell,ok,0.17279195899754995
+brotli5,Reuters,ok,0.17799862500396557
+brotli5,Silesia Dickens,ok,0.2874789999987115
+brotli5,gutenberg,ok,0.3551185410033213
+brotli5,WikiText-2 Raw,ok,0.3194448750000447
+brotli5,Pizza & Chili,ok,0.8300010830062092
+brotli6,inaugural,ok,0.43608087499887915
+brotli6,Canterbury,ok,0.05554470800416311
+brotli6,webtext,ok,0.07906499999808148
+brotli6,Calgary,ok,0.103846459001943
+brotli6,state_union,ok,0.4645787499975995
+brotli6,WMT13 combined,ok,0.0950562079960946
+brotli6,Gutenberg novels,ok,0.17160291700565722
+brotli6,Brown,ok,0.24746083300124155
+brotli6,Canterbury Large,ok,0.13185895799688296
+brotli6,Cornell,ok,0.195050166999863
+brotli6,Reuters,ok,0.19246325000131037
+brotli6,Silesia Dickens,ok,0.2633207079998101
+brotli6,gutenberg,ok,0.36535595799796283
+brotli6,WikiText-2 Raw,ok,0.33068541700049536
+brotli6,Pizza & Chili,ok,0.9247904579970054
+brotli7,inaugural,ok,0.42150045900052646
+brotli7,Canterbury,ok,0.05921354099700693
+brotli7,webtext,ok,0.08498675000009825
+brotli7,Calgary,ok,0.11860124999657273
+brotli7,state_union,ok,0.4845607910028775
+brotli7,WMT13 combined,ok,0.09724783300043782
+brotli7,Gutenberg novels,ok,0.190807874998427
+brotli7,Brown,ok,0.249625249998644
+brotli7,Canterbury Large,ok,0.15649425000447081
+brotli7,Cornell,ok,0.2608092080045026
+brotli7,Reuters,ok,0.27623074999428354
+brotli7,Silesia Dickens,ok,0.37595587500254624
+brotli7,gutenberg,ok,0.45596270799433114
+brotli7,WikiText-2 Raw,ok,0.48749400000087917
+brotli7,Pizza & Chili,ok,1.4350318329961738
+brotli8,inaugural,ok,0.4548242909950204
+brotli8,Canterbury,ok,0.06413025000074413
+brotli8,webtext,ok,0.0927763750005397
+brotli8,Calgary,ok,0.11697708399879048
+brotli8,state_union,ok,0.4875042910061893
+brotli8,WMT13 combined,ok,0.12084608300210675
+brotli8,Gutenberg novels,ok,0.2475539170045522
+brotli8,Brown,ok,0.27955958399979863
+brotli8,Canterbury Large,ok,0.19617483399633784
+brotli8,Cornell,ok,0.31273350000265054
+brotli8,Reuters,ok,0.3190044580042013
+brotli8,Silesia Dickens,time cap,0.4059550410020165
+brotli8,gutenberg,ok,0.5306720829976257
+brotli8,WikiText-2 Raw,ok,0.6238536250020843
+brotli8,Pizza & Chili,time cap,1.9683187080008793
+bsc-m03,inaugural,ok,0.7393932080012746
+bsc-m03,Canterbury,time cap,0.20785074999730568
+bsc-m03,webtext,time cap,0.29558645900397096
+bsc-m03,Calgary,time cap,0.4262914580031065
+bsc-m03,state_union,ok,0.8924448329998995
+bsc-m03,WMT13 combined,ok,0.542074541997863
+bsc-m03,Gutenberg novels,time cap,0.3192052500016871
+bsc-m03,Brown,time cap,1.2353521669938345
+bsc-m03,Canterbury Large,time cap,0.25982304199715145
+bsc-m03,Cornell,time cap,0.36312049999833107
+bsc-m03,Reuters,time cap,0.4039376660002745
+bsc-m03,Silesia Dickens,time cap,0.4050389580006595
+bsc-m03,gutenberg,time cap,1.3321900420050952
+bsc-m03,WikiText-2 Raw,time cap,0.6844049170031212
+bsc-m03,Pizza & Chili,time cap,1.969147208998038
+bzip29,inaugural,ok,0.39648145800310886
+bzip29,Canterbury,ok,0.09758595899620559
+bzip29,webtext,ok,0.14287245799641823
+bzip29,Calgary,ok,0.17670762500347337
+bzip29,state_union,ok,0.4843461250056862
+bzip29,WMT13 combined,ok,0.19460387499566423
+bzip29,Gutenberg novels,time cap,0.31970079200254986
+bzip29,Brown,ok,0.5226454580042628
+bzip29,Canterbury Large,time cap,0.26106329199683387
+bzip29,Cornell,time cap,0.36152708400186384
+bzip29,Reuters,time cap,0.40460379200521857
+bzip29,Silesia Dickens,time cap,0.4060882909980137
+bzip29,gutenberg,ok,0.9443146249977872
+bzip29,WikiText-2 Raw,time cap,0.6833674169974984
+bzip29,Pizza & Chili,time cap,1.9642325829991023
+gzip1,inaugural,ok,0.2850633329944685
+gzip1,Canterbury,ok,0.034062207996612415
+gzip1,webtext,ok,0.046892542006389704
+gzip1,Calgary,ok,0.06505024999933084
+gzip1,state_union,ok,0.34143549999862444
+gzip1,WMT13 combined,ok,0.04829245800647186
+gzip1,Gutenberg novels,ok,0.06211733300006017
+gzip1,Brown,ok,0.12165950000053272
+gzip1,Canterbury Large,ok,0.05871133400069084
+gzip1,Cornell,ok,0.0754582500012475
+gzip1,Reuters,ok,0.08653495900216512
+gzip1,Silesia Dickens,ok,0.10593387499829987
+gzip1,gutenberg,ok,0.2018867090009735
+gzip1,WikiText-2 Raw,ok,0.1357625000018743
+gzip1,Pizza & Chili,ok,0.4654129170012311
+gzip6,inaugural,ok,0.31215579199488275
+gzip6,Canterbury,ok,0.06200366700068116
+gzip6,webtext,ok,0.08740708400000585
+gzip6,Calgary,ok,0.10954141699767206
+gzip6,state_union,ok,0.38585816599515965
+gzip6,WMT13 combined,ok,0.12444408400187967
+gzip6,Gutenberg novels,ok,0.2132494589968701
+gzip6,Brown,ok,0.29659866700239945
+gzip6,Canterbury Large,ok,0.19773904100293294
+gzip6,Cornell,ok,0.31554970900469925
+gzip6,Reuters,ok,0.27928808300202945
+gzip6,Silesia Dickens,ok,0.37542274999577785
+gzip6,gutenberg,ok,0.521973082999466
+gzip6,WikiText-2 Raw,ok,0.40462591699906625
+gzip6,Pizza & Chili,ok,1.7484275000024354
+gzip9,inaugural,ok,0.3230913750012405
+gzip9,Canterbury,ok,0.06896629100083373
+gzip9,webtext,ok,0.08416979200410424
+gzip9,Calgary,ok,0.10911312499956694
+gzip9,state_union,ok,0.3408236249961192
+gzip9,WMT13 combined,ok,0.16022987500036834
+gzip9,Gutenberg novels,ok,0.2610152500055847
+gzip9,Brown,ok,0.32120612500148127
+gzip9,Canterbury Large,time cap,0.2596015420058393
+gzip9,Cornell,time cap,0.3612885409966111
+gzip9,Reuters,ok,0.40298770800291095
+gzip9,Silesia Dickens,time cap,0.40539225000247825
+gzip9,gutenberg,ok,0.6707645829956164
+gzip9,WikiText-2 Raw,ok,0.5905595419972087
+gzip9,Pizza & Chili,time cap,1.9642163749958854
+lz41,inaugural,ok,0.33350524999696063
+lz41,Canterbury,ok,0.02571633300249232
+lz41,webtext,ok,0.03547741600050358
+lz41,Calgary,ok,0.0530997079986264
+lz41,state_union,ok,0.3809273749939166
+lz41,WMT13 combined,ok,0.04464733399800025
+lz41,Gutenberg novels,ok,0.0310661670009722
+lz41,Brown,ok,0.10935937499743886
+lz41,Canterbury Large,ok,0.030175166997651104
+lz41,Cornell,ok,0.03604141699906904
+lz41,Reuters,ok,0.033065832998545375
+lz41,Silesia Dickens,ok,0.02688079200015636
+lz41,gutenberg,ok,0.136459958004707
+lz41,WikiText-2 Raw,ok,0.0457544999953825
+lz41,Pizza & Chili,ok,0.07859608299622778
+lz49,inaugural,ok,0.3340677500018501
+lz49,Canterbury,ok,0.05911908399866661
+lz49,webtext,ok,0.08015849999355851
+lz49,Calgary,ok,0.10155262500484241
+lz49,state_union,ok,0.3895360829992569
+lz49,WMT13 combined,ok,0.1320150419996935
+lz49,Gutenberg novels,ok,0.25777262499468634
+lz49,Brown,ok,0.3561974169933819
+lz49,Canterbury Large,ok,0.2253207920002751
+lz49,Cornell,ok,0.3269401670040679
+lz49,Reuters,ok,0.19723374999739463
+lz49,Silesia Dickens,ok,0.16619183299917495
+lz49,gutenberg,ok,0.4885928339936072
+lz49,WikiText-2 Raw,ok,0.2244269169968902
+lz49,Pizza & Chili,ok,0.2580292919956264
+xz1,inaugural,ok,0.43575508399953833
+xz1,Canterbury,ok,0.10427941699890653
+xz1,webtext,ok,0.13037437500315718
+xz1,Calgary,ok,0.15966587499860907
+xz1,state_union,ok,0.4853446669949335
+xz1,WMT13 combined,ok,0.1443976250011474
+xz1,Gutenberg novels,ok,0.2820021250008722
+xz1,Brown,ok,0.37070437500369735
+xz1,Canterbury Large,ok,0.2565167089996976
+xz1,Cornell,ok,0.35535195899865357
+xz1,Reuters,ok,0.37953120799647877
+xz1,Silesia Dickens,time cap,0.40406508399610175
+xz1,gutenberg,ok,0.6771792910003569
+xz1,WikiText-2 Raw,ok,0.5795468750002328
+xz1,Pizza & Chili,time cap,1.96383574999345
+xz3,inaugural,ok,0.4777649579991703
+xz3,Canterbury,ok,0.12769229100376833
+xz3,webtext,ok,0.18887445800646674
+xz3,Calgary,ok,0.20634783300192794
+xz3,state_union,ok,0.6246801669985871
+xz3,WMT13 combined,ok,0.2187072500018985
+xz3,Gutenberg novels,time cap,0.32310775000223657
+xz3,Brown,ok,0.6052256249968195
+xz3,Canterbury Large,time cap,0.26003845800005365
+xz3,Cornell,time cap,0.36296450000372715
+xz3,Reuters,time cap,0.40366033400641754
+xz3,Silesia Dickens,time cap,0.40398470900254324
+xz3,gutenberg,ok,1.1088963330039405
+xz3,WikiText-2 Raw,time cap,0.6834505419974448
+xz3,Pizza & Chili,time cap,1.9641764590051025
+xz9,inaugural,ok,0.5280699159993674
+xz9,Canterbury,time cap,0.2059269579985994
+xz9,webtext,time cap,0.2924599580001086
+xz9,Calgary,ok,0.4201004999995348
+xz9,state_union,ok,0.76585979200172
+xz9,WMT13 combined,ok,0.48223954100103583
+xz9,Gutenberg novels,time cap,0.3191922080004588
+xz9,Brown,time cap,1.232533958995191
+xz9,Canterbury Large,time cap,0.2604705829944578
+xz9,Cornell,time cap,0.36147087500285124
+xz9,Reuters,time cap,0.40410725000401726
+xz9,Silesia Dickens,time cap,0.4038211249935557
+xz9,gutenberg,time cap,1.33372862500255
+xz9,WikiText-2 Raw,time cap,0.6830953749959008
+xz9,Pizza & Chili,time cap,1.9647653339998215
+zstd1,inaugural,ok,0.4469226660003187
+zstd1,Canterbury,ok,0.030742957998882048
+zstd1,webtext,ok,0.04609958299988648
+zstd1,Calgary,ok,0.06624116700550076
+zstd1,state_union,ok,0.44822916600242024
+zstd1,WMT13 combined,ok,0.050160541002696846
+zstd1,Gutenberg novels,ok,0.03343887499795528
+zstd1,Brown,ok,0.12193658299656818
+zstd1,Canterbury Large,ok,0.03388462500151945
+zstd1,Cornell,ok,0.04017249999742489
+zstd1,Reuters,ok,0.04309833300067112
+zstd1,Silesia Dickens,ok,0.04104691599786747
+zstd1,gutenberg,ok,0.1625337080040481
+zstd1,WikiText-2 Raw,ok,0.06528179100132547
+zstd1,Pizza & Chili,ok,0.17545604200131493
+zstd10,inaugural,ok,0.47430516699387226
+zstd10,Canterbury,ok,0.052584457996999845
+zstd10,webtext,ok,0.07696029200451449
+zstd10,Calgary,ok,0.1146394160023192
+zstd10,state_union,ok,0.5794422499966458
+zstd10,WMT13 combined,ok,0.0991539169990574
+zstd10,Gutenberg novels,ok,0.16189350000058766
+zstd10,Brown,ok,0.2587875829995028
+zstd10,Canterbury Large,ok,0.1293776659949799
+zstd10,Cornell,ok,0.1787658749963157
+zstd10,Reuters,ok,0.18896058399695903
+zstd10,Silesia Dickens,ok,0.25197225000010803
+zstd10,gutenberg,ok,0.4282610000009299
+zstd10,WikiText-2 Raw,ok,0.33387320800102316
+zstd10,Pizza & Chili,ok,1.0132853329996578
+zstd11,inaugural,ok,0.5384386250007083
+zstd11,Canterbury,ok,0.0577905419995659
+zstd11,webtext,ok,0.08599195800343296
+zstd11,Calgary,ok,0.11613495799974771
+zstd11,state_union,ok,0.540704041995923
+zstd11,WMT13 combined,ok,0.100335916999029
+zstd11,Gutenberg novels,ok,0.18396670799847925
+zstd11,Brown,ok,0.2582417500016163
+zstd11,Canterbury Large,ok,0.19024370800616452
+zstd11,Cornell,ok,0.2675254589994438
+zstd11,Reuters,ok,0.2514441659950535
+zstd11,Silesia Dickens,ok,0.37082554200605955
+zstd11,gutenberg,ok,0.4912176660000114
+zstd11,WikiText-2 Raw,ok,0.45797275000222726
+zstd11,Pizza & Chili,ok,1.5033717499973136
+zstd12,inaugural,ok,0.5905614160001278
+zstd12,Canterbury,ok,0.06702133300132118
+zstd12,webtext,ok,0.10456579199671978
+zstd12,Calgary,ok,0.13809812500403496
+zstd12,state_union,ok,0.6556181250052759
+zstd12,WMT13 combined,ok,0.11668354200082831
+zstd12,Gutenberg novels,ok,0.19562191599834478
+zstd12,Brown,ok,0.28143783300038194
+zstd12,Canterbury Large,ok,0.16773354200267931
+zstd12,Cornell,ok,0.24624779199803015
+zstd12,Reuters,ok,0.2605677499959711
+zstd12,Silesia Dickens,ok,0.37728729100490455
+zstd12,gutenberg,ok,0.5230529160035076
+zstd12,WikiText-2 Raw,ok,0.4860179999959655
+zstd12,Pizza & Chili,ok,1.4845887920018868
+zstd13,inaugural,ok,0.5888480829962646
+zstd13,Canterbury,ok,0.10126479200698668
+zstd13,webtext,ok,0.15724937499908265
+zstd13,Calgary,ok,0.1941936250004801
+zstd13,state_union,ok,0.6393908750033006
+zstd13,WMT13 combined,ok,0.1755483329980052
+zstd13,Gutenberg novels,time cap,0.3174432909945608
+zstd13,Brown,ok,0.4558275420058635
+zstd13,Canterbury Large,time cap,0.25878670800011605
+zstd13,Cornell,time cap,0.36160941699927207
+zstd13,Reuters,time cap,0.40354320900223684
+zstd13,Silesia Dickens,time cap,0.40456508299394045
+zstd13,gutenberg,ok,1.0023539579997305
+zstd13,WikiText-2 Raw,time cap,0.6808761670035892
+zstd13,Pizza & Chili,time cap,1.9635611250050715
+zstd14,inaugural,ok,0.6862208749953425
+zstd14,Canterbury,ok,0.10600500000145985
+zstd14,webtext,ok,0.1761137920038891
+zstd14,Calgary,ok,0.20865220900304848
+zstd14,state_union,ok,0.7097878749991651
+zstd14,WMT13 combined,ok,0.1987089999965974
+zstd14,Gutenberg novels,time cap,0.32063341599859996
+zstd14,Brown,ok,0.5334863750031218
+zstd14,Canterbury Large,time cap,0.26006737499847077
+zstd14,Cornell,time cap,0.36041220799961593
+zstd14,Reuters,time cap,0.40451829099765746
+zstd14,Silesia Dickens,time cap,0.40450166699883994
+zstd14,gutenberg,ok,1.0840119580025203
+zstd14,WikiText-2 Raw,time cap,0.6820987079991028
+zstd14,Pizza & Chili,time cap,1.9650895829981891
+zstd15,inaugural,ok,0.6960091670043766
+zstd15,Canterbury,ok,0.10243099999934202
+zstd15,webtext,ok,0.16477470799873117
+zstd15,Calgary,ok,0.19258200000331271
+zstd15,state_union,ok,0.7185820830054581
+zstd15,WMT13 combined,ok,0.20260245800454868
+zstd15,Gutenberg novels,time cap,0.319594041997334
+zstd15,Brown,ok,0.5365850000016508
+zstd15,Canterbury Large,time cap,0.2590566660001059
+zstd15,Cornell,time cap,0.3627716659975704
+zstd15,Reuters,time cap,0.40716308300034143
+zstd15,Silesia Dickens,time cap,0.4049462500042864
+zstd15,gutenberg,ok,1.1443133749999106
+zstd15,WikiText-2 Raw,time cap,0.6831501249980647
+zstd15,Pizza & Chili,time cap,1.9645343750016764
+zstd16,inaugural,ok,0.5924845409972477
+zstd16,Canterbury,ok,0.13164720799977658
+zstd16,webtext,ok,0.20254858300177148
+zstd16,Calgary,ok,0.27124858300521737
+zstd16,state_union,ok,0.6538354170043021
+zstd16,WMT13 combined,ok,0.25085479100380326
+zstd16,Gutenberg novels,time cap,0.3188654999976279
+zstd16,Brown,ok,0.6364946250032517
+zstd16,Canterbury Large,time cap,0.25744549999944866
+zstd16,Cornell,time cap,0.36254091699811397
+zstd16,Reuters,time cap,0.4041415839965339
+zstd16,Silesia Dickens,time cap,0.4060177499995916
+zstd16,gutenberg,time cap,1.33291887499945
+zstd16,WikiText-2 Raw,time cap,0.6837544579975656
+zstd16,Pizza & Chili,time cap,1.9649605419981526
+zstd17,inaugural,ok,0.5880078750051325
+zstd17,Canterbury,ok,0.1459886250013369
+zstd17,webtext,ok,0.22386870800255565
+zstd17,Calgary,ok,0.2957340830034809
+zstd17,state_union,ok,0.7944169580005109
+zstd17,WMT13 combined,ok,0.297839415994531
+zstd17,Gutenberg novels,time cap,0.3200584579972201
+zstd17,Brown,ok,0.7462226250063395
+zstd17,Canterbury Large,time cap,0.2609957500026212
+zstd17,Cornell,time cap,0.36340558400115697
+zstd17,Reuters,time cap,0.4042140419987845
+zstd17,Silesia Dickens,time cap,0.4039973339968128
+zstd17,gutenberg,time cap,1.3336817089948454
+zstd17,WikiText-2 Raw,time cap,0.6832250829975237
+zstd17,Pizza & Chili,time cap,1.9642277499951888
+zstd18,inaugural,ok,0.6127994580019731
+zstd18,Canterbury,ok,0.1714187920006225
+zstd18,webtext,ok,0.2649440420063911
+zstd18,Calgary,ok,0.30934533400431974
+zstd18,state_union,ok,0.8382798750026268
+zstd18,WMT13 combined,ok,0.4099666670008446
+zstd18,Gutenberg novels,time cap,0.3201379999954952
+zstd18,Brown,ok,1.0042376659985166
+zstd18,Canterbury Large,time cap,0.2594222080006148
+zstd18,Cornell,time cap,0.3608550419958192
+zstd18,Reuters,time cap,0.4039711660007015
+zstd18,Silesia Dickens,time cap,0.4043269579997286
+zstd18,gutenberg,time cap,1.3331505000023753
+zstd18,WikiText-2 Raw,time cap,0.6834986670000944
+zstd18,Pizza & Chili,time cap,1.9642922909988556
+zstd19,inaugural,ok,0.8290067499983707
+zstd19,Canterbury,time cap,0.21507316600036575
+zstd19,webtext,time cap,0.29786179199436447
+zstd19,Calgary,time cap,0.4295717080021859
+zstd19,state_union,ok,1.0760684999986552
+zstd19,WMT13 combined,ok,0.4387619580011233
+zstd19,Gutenberg novels,time cap,0.31960345799598144
+zstd19,Brown,ok,1.1596105419957894
+zstd19,Canterbury Large,time cap,0.2614793329994427
+zstd19,Cornell,time cap,0.3639077499974519
+zstd19,Reuters,time cap,0.4025202499979059
+zstd19,Silesia Dickens,time cap,0.4058035000052769
+zstd19,gutenberg,time cap,1.3332131249990198
+zstd19,WikiText-2 Raw,time cap,0.6835166250020848
+zstd19,Pizza & Chili,time cap,1.9650819579983363
+zstd2,inaugural,ok,0.43755254200368654
+zstd2,Canterbury,ok,0.03499716700025601
+zstd2,webtext,ok,0.04906629199831514
+zstd2,Calgary,ok,0.07095162499899743
+zstd2,state_union,ok,0.4297109580002143
+zstd2,WMT13 combined,ok,0.05217833299684571
+zstd2,Gutenberg novels,ok,0.044193583002197556
+zstd2,Brown,ok,0.14433295799972257
+zstd2,Canterbury Large,ok,0.04294462499819929
+zstd2,Cornell,ok,0.057839624998450745
+zstd2,Reuters,ok,0.062022165999223944
+zstd2,Silesia Dickens,ok,0.06375179099995876
+zstd2,gutenberg,ok,0.18771649999689544
+zstd2,WikiText-2 Raw,ok,0.08072604200424394
+zstd2,Pizza & Chili,ok,0.21462804199836683
+zstd20,inaugural,time cap,0.96728145799716
+zstd20,Canterbury,time cap,0.2086501669982681
+zstd20,webtext,time cap,0.2945374159971834
+zstd20,Calgary,ok,0.4199595419995603
+zstd20,state_union,ok,1.3879095829979633
+zstd20,WMT13 combined,ok,0.5167491660031374
+zstd20,Gutenberg novels,time cap,0.31882041600329103
+zstd20,Brown,ok,1.2267223750022822
+zstd20,Canterbury Large,time cap,0.26039179200597573
+zstd20,Cornell,time cap,0.3631275829975493
+zstd20,Reuters,time cap,0.40374366699688835
+zstd20,Silesia Dickens,time cap,0.4047216250037309
+zstd20,gutenberg,time cap,1.3322234590013977
+zstd20,WikiText-2 Raw,time cap,0.6850515830010409
+zstd20,Pizza & Chili,time cap,1.9653967909980565
+zstd21,inaugural,time cap,0.9661028749978868
+zstd21,Canterbury,time cap,0.2082576250031707
+zstd21,webtext,time cap,0.2963770420028595
+zstd21,Calgary,time cap,0.42784712499997113
+zstd21,state_union,time cap,1.3955312499965657
+zstd21,WMT13 combined,ok,0.5172090830019442
+zstd21,Gutenberg novels,time cap,0.32202295800379943
+zstd21,Brown,time cap,1.2364074170036474
+zstd21,Canterbury Large,time cap,0.2599000409973087
+zstd21,Cornell,time cap,0.36293529100657906
+zstd21,Reuters,time cap,0.40546837500005495
+zstd21,Silesia Dickens,time cap,0.4064992500061635
+zstd21,gutenberg,time cap,1.3346654169945396
+zstd21,WikiText-2 Raw,time cap,0.6859910410057637
+zstd21,Pizza & Chili,time cap,1.9666863329985063
+zstd22,inaugural,time cap,0.9609677089974866
+zstd22,Canterbury,time cap,0.21410870800173143
+zstd22,webtext,time cap,0.3003949999983888
+zstd22,Calgary,time cap,0.43225641699973494
+zstd22,state_union,time cap,1.4063865830030409
+zstd22,WMT13 combined,time cap,0.6102247499948135
+zstd22,Gutenberg novels,time cap,0.3257507920061471
+zstd22,Brown,time cap,1.2400069579962292
+zstd22,Canterbury Large,time cap,0.26846341700002085
+zstd22,Cornell,time cap,0.37025816700042924
+zstd22,Reuters,time cap,0.40797700000257464
+zstd22,Silesia Dickens,time cap,0.41148737500043353
+zstd22,gutenberg,time cap,1.335749334000866
+zstd22,WikiText-2 Raw,time cap,0.6883917919985834
+zstd22,Pizza & Chili,time cap,1.9696804579944
+zstd3,inaugural,ok,0.46188983300089603
+zstd3,Canterbury,ok,0.04867141599970637
+zstd3,webtext,ok,0.057772833002672996
+zstd3,Calgary,ok,0.08146558300359175
+zstd3,state_union,ok,0.5061750000022585
+zstd3,WMT13 combined,ok,0.05082533299719216
+zstd3,Gutenberg novels,ok,0.046802249999018386
+zstd3,Brown,ok,0.13683608299470507
+zstd3,Canterbury Large,ok,0.04206191599951126
+zstd3,Cornell,ok,0.05547191700316034
+zstd3,Reuters,ok,0.05755250000220258
+zstd3,Silesia Dickens,ok,0.06814404200122226
+zstd3,gutenberg,ok,0.20507375000306638
+zstd3,WikiText-2 Raw,ok,0.10057133399823215
+zstd3,Pizza & Chili,ok,0.2287087500008056
+zstd4,inaugural,ok,0.4069820000004256
+zstd4,Canterbury,ok,0.03168345799349481
+zstd4,webtext,ok,0.04898341700027231
+zstd4,Calgary,ok,0.06949020899628522
+zstd4,state_union,ok,0.4418059160016128
+zstd4,WMT13 combined,ok,0.05356716600363143
+zstd4,Gutenberg novels,ok,0.04615412499697413
+zstd4,Brown,ok,0.13698049999948125
+zstd4,Canterbury Large,ok,0.04243125000357395
+zstd4,Cornell,ok,0.0566178749941173
+zstd4,Reuters,ok,0.05886491700221086
+zstd4,Silesia Dickens,ok,0.0629051249998156
+zstd4,gutenberg,ok,0.18590437500097323
+zstd4,WikiText-2 Raw,ok,0.09142891600640723
+zstd4,Pizza & Chili,ok,0.23538012499921024
+zstd5,inaugural,ok,0.4531438749982044
+zstd5,Canterbury,ok,0.04132170799857704
+zstd5,webtext,ok,0.0604690420004772
+zstd5,Calgary,ok,0.08640012500109151
+zstd5,state_union,ok,0.4599093750002794
+zstd5,WMT13 combined,ok,0.05768020899995463
+zstd5,Gutenberg novels,ok,0.0757562080034404
+zstd5,Brown,ok,0.16892091699992307
+zstd5,Canterbury Large,ok,0.055898500002513174
+zstd5,Cornell,ok,0.09126941700378666
+zstd5,Reuters,ok,0.07843354100623401
+zstd5,Silesia Dickens,ok,0.08792445799917914
+zstd5,gutenberg,ok,0.24731687500025146
+zstd5,WikiText-2 Raw,ok,0.1347274580039084
+zstd5,Pizza & Chili,ok,0.3487843749971944
+zstd6,inaugural,ok,0.4733808750024764
+zstd6,Canterbury,ok,0.04442379099782556
+zstd6,webtext,ok,0.06295587500062538
+zstd6,Calgary,ok,0.09287687500182074
+zstd6,state_union,ok,0.4825165840011323
+zstd6,WMT13 combined,ok,0.07186091699986719
+zstd6,Gutenberg novels,ok,0.08752070800255751
+zstd6,Brown,ok,0.17080566599906888
+zstd6,Canterbury Large,ok,0.0721004160004668
+zstd6,Cornell,ok,0.09898454199719708
+zstd6,Reuters,ok,0.10290062499552732
+zstd6,Silesia Dickens,ok,0.12139700000261655
+zstd6,gutenberg,ok,0.2558649170023273
+zstd6,WikiText-2 Raw,ok,0.1826428330023191
+zstd6,Pizza & Chili,ok,0.48367595900344895
+zstd7,inaugural,ok,0.42738200000167126
+zstd7,Canterbury,ok,0.04200225000386126
+zstd7,webtext,ok,0.06336149999697227
+zstd7,Calgary,ok,0.08836766600143164
+zstd7,state_union,ok,0.4720939170001657
+zstd7,WMT13 combined,ok,0.07733554099831963
+zstd7,Gutenberg novels,ok,0.10222487500141142
+zstd7,Brown,ok,0.1956490419979673
+zstd7,Canterbury Large,ok,0.09130062500480562
+zstd7,Cornell,ok,0.11666283399972599
+zstd7,Reuters,ok,0.11495445799664594
+zstd7,Silesia Dickens,ok,0.14194441600557184
+zstd7,gutenberg,ok,0.2701897500010091
+zstd7,WikiText-2 Raw,ok,0.18321279199881246
+zstd7,Pizza & Chili,ok,0.5475556669989601
+zstd8,inaugural,ok,0.4220724170008907
+zstd8,Canterbury,ok,0.04302641699905507
+zstd8,webtext,ok,0.06825108300108695
+zstd8,Calgary,ok,0.09096683299867436
+zstd8,state_union,ok,0.5197457500034943
+zstd8,WMT13 combined,ok,0.08279879199835705
+zstd8,Gutenberg novels,ok,0.12516237499949057
+zstd8,Brown,ok,0.21967174999736017
+zstd8,Canterbury Large,ok,0.10803629199654097
+zstd8,Cornell,ok,0.14301295899349498
+zstd8,Reuters,ok,0.14262070899712853
+zstd8,Silesia Dickens,ok,0.18373741700634127
+zstd8,gutenberg,ok,0.3248347080007079
+zstd8,WikiText-2 Raw,ok,0.25361229199916124
+zstd8,Pizza & Chili,ok,0.7143397920008283
+zstd9,inaugural,ok,0.5205162500060396
+zstd9,Canterbury,ok,0.04585945899452781
+zstd9,webtext,ok,0.07116404199769022
+zstd9,Calgary,ok,0.09786970799905248
+zstd9,state_union,ok,0.5310153329992318
+zstd9,WMT13 combined,ok,0.08140804100548849
+zstd9,Gutenberg novels,ok,0.12213708300259896
+zstd9,Brown,ok,0.2060154999999213
+zstd9,Canterbury Large,ok,0.09514337499422254
+zstd9,Cornell,ok,0.13547262499923818
+zstd9,Reuters,ok,0.16150425000523683
+zstd9,Silesia Dickens,ok,0.21567666700138943
+zstd9,gutenberg,ok,0.3128577499956009
+zstd9,WikiText-2 Raw,ok,0.2299207919932087
+zstd9,Pizza & Chili,ok,0.6776039579999633
+LPAQ8e,inaugural,time cap,0.9583165000003646
+LPAQ8e,Canterbury,time cap,0.20849916599399876
+LPAQ8e,webtext,time cap,0.29290570900047896
+LPAQ8e,Calgary,time cap,0.428642166996724
+LPAQ8e,state_union,time cap,1.3985426249928423
+LPAQ8e,WMT13 combined,time cap,0.6050497920005
+LPAQ8e,Gutenberg novels,time cap,0.3210153330001049
+LPAQ8e,Brown,time cap,1.2372632500046166
+LPAQ8e,Canterbury Large,time cap,0.2581509170049685
+LPAQ8e,Cornell,time cap,0.3625605830020504
+LPAQ8e,Reuters,time cap,0.40490341700206045
+LPAQ8e,Silesia Dickens,time cap,0.40612570800294634
+LPAQ8e,gutenberg,time cap,1.3347772500055726
+LPAQ8e,WikiText-2 Raw,time cap,0.6843393750023097
+LPAQ8e,Pizza & Chili,time cap,1.9634994169973652
+MCM default,inaugural,time cap,0.9665346249967115
+MCM default,Canterbury,time cap,0.21052816700102994
+MCM default,webtext,time cap,0.29620991599949775
+MCM default,Calgary,time cap,0.42732733299635584
+MCM default,state_union,time cap,1.4006181669974467
+MCM default,WMT13 combined,time cap,0.6069604579970473
+MCM default,Gutenberg novels,time cap,0.3194543749996228
+MCM default,Brown,time cap,1.2365979590031202
+MCM default,Canterbury Large,time cap,0.26119145799748367
+MCM default,Cornell,time cap,0.3658892500025104
+MCM default,Reuters,time cap,0.40496354200149653
+MCM default,Silesia Dickens,time cap,0.40683816600358114
+MCM default,gutenberg,time cap,1.3361110830010148
+MCM default,WikiText-2 Raw,time cap,0.6841783750060131
+MCM default,Pizza & Chili,time cap,1.9684699999997974
+MCM fast,inaugural,time cap,0.9649884999962524
+MCM fast,Canterbury,time cap,0.2060325419952278
+MCM fast,webtext,time cap,0.2945035829980043
+MCM fast,Calgary,time cap,0.42848195899568964
+MCM fast,state_union,time cap,1.3980119169937097
+MCM fast,WMT13 combined,time cap,0.6042553750012303
+MCM fast,Gutenberg novels,time cap,0.3225742499998887
+MCM fast,Brown,time cap,1.2387804169993615
+MCM fast,Canterbury Large,time cap,0.26363079200382344
+MCM fast,Cornell,time cap,0.36392695799440844
+MCM fast,Reuters,time cap,0.40536070900270715
+MCM fast,Silesia Dickens,time cap,0.4067639999993844
+MCM fast,gutenberg,time cap,1.334315833999426
+MCM fast,WikiText-2 Raw,time cap,0.6871444999997038
+MCM fast,Pizza & Chili,time cap,1.9672779579996131
+PAQ8hp12,inaugural,time cap,0.9620174169976963
+PAQ8hp12,Canterbury,time cap,0.2104152080064523
+PAQ8hp12,webtext,time cap,0.29547691700281575
+PAQ8hp12,Calgary,time cap,0.42932220899820095
+PAQ8hp12,state_union,time cap,1.4014292919964646
+PAQ8hp12,WMT13 combined,time cap,0.6071122919966001
+PAQ8hp12,Gutenberg novels,time cap,0.32036012499884237
+PAQ8hp12,Brown,time cap,1.238308332998713
+PAQ8hp12,Canterbury Large,time cap,0.2617134590036585
+PAQ8hp12,Cornell,time cap,0.36294987500150455
+PAQ8hp12,Reuters,time cap,0.40591766699799336
+PAQ8hp12,Silesia Dickens,time cap,0.4059554580016993
+PAQ8hp12,gutenberg,time cap,1.3357337920024293
+PAQ8hp12,WikiText-2 Raw,time cap,0.6849577079992741
+PAQ8hp12,Pizza & Chili,time cap,1.9653356249982608
+PAQ8px,inaugural,time cap,0.9640460840018932
+PAQ8px,Canterbury,time cap,0.21020970799872885
+PAQ8px,webtext,time cap,0.29444737500307383
+PAQ8px,Calgary,time cap,0.42880850000074133
+PAQ8px,state_union,time cap,1.4021844579983735
+PAQ8px,WMT13 combined,time cap,0.6061349590017926
+PAQ8px,Gutenberg novels,time cap,0.32039833400631323
+PAQ8px,Brown,time cap,1.2387246250000317
+PAQ8px,Canterbury Large,time cap,0.2619655420057825
+PAQ8px,Cornell,time cap,0.3640214580009342
+PAQ8px,Reuters,time cap,0.4063975829994888
+PAQ8px,Silesia Dickens,time cap,0.4066629160006414
+PAQ8px,gutenberg,time cap,1.3365247499968973
+PAQ8px,WikiText-2 Raw,time cap,0.6859359590016538
+PAQ8px,Pizza & Chili,time cap,1.9657921250036452
+WRT+BSC0,inaugural,time cap,0.9664331250023679
+WRT+BSC0,Canterbury,time cap,0.20992091699736193
+WRT+BSC0,webtext,ok,0.30742825000197627
+WRT+BSC0,Calgary,ok,0.418033292000473
+WRT+BSC0,state_union,time cap,1.4037665409996407
+WRT+BSC0,WMT13 combined,ok,0.4284674169975915
+WRT+BSC0,Gutenberg novels,time cap,0.3245047500022338
+WRT+BSC0,Brown,ok,1.0377618340062327
+WRT+BSC0,Canterbury Large,time cap,0.2593613329954678
+WRT+BSC0,Cornell,time cap,0.3706324999948265
+WRT+BSC0,Reuters,time cap,0.4044702910032356
+WRT+BSC0,Silesia Dickens,time cap,0.40640012500080047
+WRT+BSC0,gutenberg,time cap,1.3347100840037456
+WRT+BSC0,WikiText-2 Raw,time cap,0.6839743340024143
+WRT+BSC0,Pizza & Chili,time cap,1.9641584159980994
+WRT+BSC1,inaugural,time cap,0.9781544159995974
+WRT+BSC1,Canterbury,time cap,0.2106475420005154
+WRT+BSC1,webtext,time cap,0.29583691700099735
+WRT+BSC1,Calgary,time cap,0.44279958400147734
+WRT+BSC1,state_union,time cap,1.4050657499974477
+WRT+BSC1,WMT13 combined,ok,0.45355783300328767
+WRT+BSC1,Gutenberg novels,time cap,0.3289864580001449
+WRT+BSC1,Brown,ok,1.0251700829976471
+WRT+BSC1,Canterbury Large,time cap,0.26535716600483283
+WRT+BSC1,Cornell,time cap,0.3663699169992469
+WRT+BSC1,Reuters,time cap,0.40872312499413965
+WRT+BSC1,Silesia Dickens,time cap,0.4040186670026742
+WRT+BSC1,gutenberg,time cap,1.345415542004048
+WRT+BSC1,WikiText-2 Raw,time cap,0.6884935830021277
+WRT+BSC1,Pizza & Chili,time cap,1.9666189159979695
+WRT+BSC2,inaugural,time cap,0.9621164170021075
+WRT+BSC2,Canterbury,time cap,0.21141029199498007
+WRT+BSC2,webtext,time cap,0.3068240840002545
+WRT+BSC2,Calgary,time cap,0.4220939160004491
+WRT+BSC2,state_union,time cap,1.412996833001671
+WRT+BSC2,WMT13 combined,ok,0.47102320800331654
+WRT+BSC2,Gutenberg novels,time cap,0.3204094999964582
+WRT+BSC2,Brown,ok,1.048373999998148
+WRT+BSC2,Canterbury Large,time cap,0.264222540994524
+WRT+BSC2,Cornell,time cap,0.3598603330028709
+WRT+BSC2,Reuters,time cap,0.41092795800068416
+WRT+BSC2,Silesia Dickens,time cap,0.40894141599710565
+WRT+BSC2,gutenberg,time cap,1.3407603330051643
+WRT+BSC2,WikiText-2 Raw,time cap,0.6879052079966641
+WRT+BSC2,Pizza & Chili,time cap,1.9692184579980676
+WRT+Kanzi6,inaugural,time cap,0.9757139580033254
+WRT+Kanzi6,Canterbury,time cap,0.22088562499993714
+WRT+Kanzi6,webtext,time cap,0.3002274170066812
+WRT+Kanzi6,Calgary,time cap,0.44745824999699835
+WRT+Kanzi6,state_union,time cap,1.4049837499987916
+WRT+Kanzi6,WMT13 combined,ok,0.603708334005205
+WRT+Kanzi6,Gutenberg novels,time cap,0.32354379200114636
+WRT+Kanzi6,Brown,ok,1.061322667002969
+WRT+Kanzi6,Canterbury Large,time cap,0.26278412499959813
+WRT+Kanzi6,Cornell,time cap,0.36709845799487084
+WRT+Kanzi6,Reuters,time cap,0.4077198339946335
+WRT+Kanzi6,Silesia Dickens,time cap,0.40444270800071536
+WRT+Kanzi6,gutenberg,time cap,1.3329883749975124
+WRT+Kanzi6,WikiText-2 Raw,time cap,0.6884178340042126
+WRT+Kanzi6,Pizza & Chili,time cap,1.9676228329990408
+WRT+Kanzi7,inaugural,time cap,0.9833292500043171
+WRT+Kanzi7,Canterbury,time cap,0.20595745800528675
+WRT+Kanzi7,webtext,time cap,0.31542041699867696
+WRT+Kanzi7,Calgary,time cap,0.4434720829958678
+WRT+Kanzi7,state_union,time cap,1.401152667000133
+WRT+Kanzi7,WMT13 combined,ok,0.5501030410014209
+WRT+Kanzi7,Gutenberg novels,time cap,0.32328379100363236
+WRT+Kanzi7,Brown,ok,1.0718742500030203
+WRT+Kanzi7,Canterbury Large,time cap,0.2658120409978437
+WRT+Kanzi7,Cornell,time cap,0.36630758400133345
+WRT+Kanzi7,Reuters,time cap,0.4087444169999799
+WRT+Kanzi7,Silesia Dickens,time cap,0.4084733330018935
+WRT+Kanzi7,gutenberg,time cap,1.345588833995862
+WRT+Kanzi7,WikiText-2 Raw,time cap,0.6873830829936196
+WRT+Kanzi7,Pizza & Chili,time cap,1.9671805830002995
+WRT+Kanzi8,inaugural,time cap,0.9610023330023978
+WRT+Kanzi8,Canterbury,time cap,0.20835854100005236
+WRT+Kanzi8,webtext,time cap,0.2957845839991933
+WRT+Kanzi8,Calgary,time cap,0.43085716600035084
+WRT+Kanzi8,state_union,time cap,1.4075304579964723
+WRT+Kanzi8,WMT13 combined,time cap,0.6086363340000389
+WRT+Kanzi8,Gutenberg novels,time cap,0.326008832998923
+WRT+Kanzi8,Brown,time cap,1.24032954100403
+WRT+Kanzi8,Canterbury Large,time cap,0.26709704200038686
+WRT+Kanzi8,Cornell,time cap,0.3666916250003851
+WRT+Kanzi8,Reuters,time cap,0.40818254200712545
+WRT+Kanzi8,Silesia Dickens,time cap,0.4114823339987197
+WRT+Kanzi8,gutenberg,time cap,1.3421895840001525
+WRT+Kanzi8,WikiText-2 Raw,time cap,0.688092083997617
+WRT+Kanzi8,Pizza & Chili,time cap,1.9698234999959823
+WRT+PPMd5,inaugural,time cap,0.9810448750067735
+WRT+PPMd5,Canterbury,time cap,0.21742600000288803
+WRT+PPMd5,webtext,time cap,0.2957667080045212
+WRT+PPMd5,Calgary,time cap,0.4494988749938784
+WRT+PPMd5,state_union,time cap,1.3986537080054404
+WRT+PPMd5,WMT13 combined,time cap,0.6018908750047558
+WRT+PPMd5,Gutenberg novels,time cap,0.3205957500031218
+WRT+PPMd5,Brown,time cap,1.250009499999578
+WRT+PPMd5,Canterbury Large,time cap,0.2627874999961932
+WRT+PPMd5,Cornell,time cap,0.3622936669999035
+WRT+PPMd5,Reuters,time cap,0.40844354200089583
+WRT+PPMd5,Silesia Dickens,time cap,0.40864562500064494
+WRT+PPMd5,gutenberg,time cap,1.3370036669948604
+WRT+PPMd5,WikiText-2 Raw,time cap,0.6878279169977759
+WRT+PPMd5,Pizza & Chili,time cap,1.9673875829976168
+WRT+PPMd6,inaugural,time cap,0.975621042001876
+WRT+PPMd6,Canterbury,time cap,0.21004658400488552
+WRT+PPMd6,webtext,time cap,0.30414708299940685
+WRT+PPMd6,Calgary,time cap,0.4400382499952684
+WRT+PPMd6,state_union,time cap,1.4055235829946469
+WRT+PPMd6,WMT13 combined,time cap,0.6043692079983884
+WRT+PPMd6,Gutenberg novels,time cap,0.3210946659964975
+WRT+PPMd6,Brown,time cap,1.2372980000000098
+WRT+PPMd6,Canterbury Large,time cap,0.2626479169994127
+WRT+PPMd6,Cornell,time cap,0.3676547919967561
+WRT+PPMd6,Reuters,time cap,0.40739066699461546
+WRT+PPMd6,Silesia Dickens,time cap,0.4080651670010411
+WRT+PPMd6,gutenberg,time cap,1.3372323750008945
+WRT+PPMd6,WikiText-2 Raw,time cap,0.6881687920031254
+WRT+PPMd6,Pizza & Chili,time cap,1.9670441249982105
+WRT+PPMd7,inaugural,time cap,0.9750292910030112
+WRT+PPMd7,Canterbury,time cap,0.21101845900557237
+WRT+PPMd7,webtext,time cap,0.29626091699901735
+WRT+PPMd7,Calgary,time cap,0.4284516249972512
+WRT+PPMd7,state_union,time cap,1.4159749999962514
+WRT+PPMd7,WMT13 combined,time cap,0.6049299999940558
+WRT+PPMd7,Gutenberg novels,time cap,0.32544591699843295
+WRT+PPMd7,Brown,time cap,1.2452502089945483
+WRT+PPMd7,Canterbury Large,time cap,0.2629508749960223
+WRT+PPMd7,Cornell,time cap,0.3670226670001284
+WRT+PPMd7,Reuters,time cap,0.408384082998964
+WRT+PPMd7,Silesia Dickens,time cap,0.4117363330005901
+WRT+PPMd7,gutenberg,time cap,1.3332656670027063
+WRT+PPMd7,WikiText-2 Raw,time cap,0.6879410410037963
+WRT+PPMd7,Pizza & Chili,time cap,1.9668117920009536
+WRT+PPMd8,inaugural,time cap,0.9788409579996369
+WRT+PPMd8,Canterbury,time cap,0.21152512499975273
+WRT+PPMd8,webtext,time cap,0.31244908300141105
+WRT+PPMd8,Calgary,time cap,0.4265730840052129
+WRT+PPMd8,state_union,time cap,1.4204727500036824
+WRT+PPMd8,WMT13 combined,time cap,0.6077457499995944
+WRT+PPMd8,Gutenberg novels,time cap,0.3249013750028098
+WRT+PPMd8,Brown,time cap,1.2452551250025863
+WRT+PPMd8,Canterbury Large,time cap,0.26275175000046147
+WRT+PPMd8,Cornell,time cap,0.3666127910037176
+WRT+PPMd8,Reuters,time cap,0.4089908749956521
+WRT+PPMd8,Silesia Dickens,time cap,0.40313966699613957
+WRT+PPMd8,gutenberg,time cap,1.3458962079967023
+WRT+PPMd8,WikiText-2 Raw,time cap,0.6880840420053573
+WRT+PPMd8,Pizza & Chili,time cap,1.9698947920041974
+ZPAQ1,inaugural,ok,0.482591207997757
+ZPAQ1,Canterbury,ok,0.18995570900005987
+ZPAQ1,webtext,ok,0.2505475420039147
+ZPAQ1,Calgary,ok,0.23686616699706065
+ZPAQ1,state_union,ok,0.5666584159989725
+ZPAQ1,WMT13 combined,ok,0.25782420900213765
+ZPAQ1,Gutenberg novels,time cap,0.323973250000563
+ZPAQ1,Brown,ok,0.676383749996603
+ZPAQ1,Canterbury Large,time cap,0.26563475000148173
+ZPAQ1,Cornell,time cap,0.3661573749996023
+ZPAQ1,Reuters,time cap,0.4083031249974738
+ZPAQ1,Silesia Dickens,time cap,0.40871762500319164
+ZPAQ1,gutenberg,ok,1.1652357499988284
+ZPAQ1,WikiText-2 Raw,time cap,0.6889755840020371
+ZPAQ1,Pizza & Chili,time cap,1.966395540999656
+ZPAQ2,inaugural,ok,0.5081654169989633
+ZPAQ2,Canterbury,ok,0.20864333400095347
+ZPAQ2,webtext,time cap,0.3053845419999561
+ZPAQ2,Calgary,ok,0.3808267499989597
+ZPAQ2,state_union,ok,0.6708699580049142
+ZPAQ2,WMT13 combined,ok,0.3991396660057944
+ZPAQ2,Gutenberg novels,time cap,0.3213944579983945
+ZPAQ2,Brown,ok,1.0405559169957996
+ZPAQ2,Canterbury Large,time cap,0.2639859580012853
+ZPAQ2,Cornell,time cap,0.36669624999922235
+ZPAQ2,Reuters,time cap,0.4084195409959648
+ZPAQ2,Silesia Dickens,time cap,0.40824345799774164
+ZPAQ2,gutenberg,time cap,1.3393337079978664
+ZPAQ2,WikiText-2 Raw,time cap,0.6858834579979884
+ZPAQ2,Pizza & Chili,time cap,1.9668590830042376
+ZPAQ3,inaugural,ok,0.7134730420002597
+ZPAQ3,Canterbury,time cap,0.21443879199796356
+ZPAQ3,webtext,time cap,0.2995533329958562
+ZPAQ3,Calgary,time cap,0.43728441699931864
+ZPAQ3,state_union,ok,1.1928286670008674
+ZPAQ3,WMT13 combined,time cap,0.6074898329970893
+ZPAQ3,Gutenberg novels,time cap,0.3249712079996243
+ZPAQ3,Brown,time cap,1.2397255830001086
+ZPAQ3,Canterbury Large,time cap,0.2645627920064726
+ZPAQ3,Cornell,time cap,0.36659441699885065
+ZPAQ3,Reuters,time cap,0.40834379200532567
+ZPAQ3,Silesia Dickens,time cap,0.40910366699972656
+ZPAQ3,gutenberg,time cap,1.3368645000009565
+ZPAQ3,WikiText-2 Raw,time cap,0.6876191250048578
+ZPAQ3,Pizza & Chili,time cap,1.9674794160018791
+ZPAQ4,inaugural,time cap,0.963450000002922
+ZPAQ4,Canterbury,time cap,0.2136985829929472
+ZPAQ4,webtext,time cap,0.2957909160031704
+ZPAQ4,Calgary,time cap,0.4328092080031638
+ZPAQ4,state_union,time cap,1.4037897500020335
+ZPAQ4,WMT13 combined,time cap,0.5995531250009662
+ZPAQ4,Gutenberg novels,time cap,0.3228071670018835
+ZPAQ4,Brown,time cap,1.2408967500014114
+ZPAQ4,Canterbury Large,time cap,0.2626774589953129
+ZPAQ4,Cornell,time cap,0.36664437500439817
+ZPAQ4,Reuters,time cap,0.4083430840037181
+ZPAQ4,Silesia Dickens,time cap,0.4086073750004289
+ZPAQ4,gutenberg,time cap,1.3379325419955421
+ZPAQ4,WikiText-2 Raw,time cap,0.6870534580011736
+ZPAQ4,Pizza & Chili,time cap,1.966857749997871
+ZPAQ5,inaugural,time cap,0.9658074170001782
+ZPAQ5,Canterbury,time cap,0.2125358330013114
+ZPAQ5,webtext,time cap,0.2999943750037346
+ZPAQ5,Calgary,time cap,0.43329470800381387
+ZPAQ5,state_union,time cap,1.4039054169988958
+ZPAQ5,WMT13 combined,time cap,0.6085506249946775
+ZPAQ5,Gutenberg novels,time cap,0.325423583999509
+ZPAQ5,Brown,time cap,1.241144917003112
+ZPAQ5,Canterbury Large,time cap,0.26342479099548655
+ZPAQ5,Cornell,time cap,0.3667124999992666
+ZPAQ5,Reuters,time cap,0.4082200000048033
+ZPAQ5,Silesia Dickens,time cap,0.4127310830008355
+ZPAQ5,gutenberg,time cap,1.336825874997885
+ZPAQ5,WikiText-2 Raw,time cap,0.6884152089987765
+ZPAQ5,Pizza & Chili,time cap,1.97058491599455
+cmix,inaugural,time cap,1.0164565830054926
+cmix,Canterbury,time cap,0.23993133399926592
+cmix,webtext,time cap,0.3349469999957364
+cmix,Calgary,time cap,0.47927120800159173
+cmix,state_union,time cap,1.6013075000009849
+cmix,WMT13 combined,time cap,0.6766704999972717
+cmix,Gutenberg novels,time cap,0.3339788329976727
+cmix,Brown,time cap,1.3860271250014193
+cmix,Canterbury Large,time cap,0.26451404099498177
+cmix,Cornell,time cap,0.3794549169979291
+cmix,Reuters,time cap,0.4099105830027838
+cmix,Silesia Dickens,time cap,0.4095466660000966
+cmix,gutenberg,time cap,1.4634035409981152
+cmix,WikiText-2 Raw,time cap,0.6857209579975461
+cmix,Pizza & Chili,time cap,1.969566042003862

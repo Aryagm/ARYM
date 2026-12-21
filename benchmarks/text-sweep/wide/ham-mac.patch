@@ -1,0 +1,39 @@
+diff --git a/lzhamdecomp/lzham_platform.cpp b/lzhamdecomp/lzham_platform.cpp
+index cfc85c1..cbdaaae 100644
+--- a/lzhamdecomp/lzham_platform.cpp
++++ b/lzhamdecomp/lzham_platform.cpp
+@@ -62,7 +62,7 @@ void lzham_debug_break(void)
+ #if LZHAM_USE_WIN32_API
+    DebugBreak();
+ #elif (TARGET_OS_MAC == 1) && (TARGET_IPHONE_SIMULATOR == 0) && (TARGET_OS_IPHONE == 0)
+-   __asm {int 3}
++   __builtin_trap();
+ #else
+    assert(0);
+ #endif
+diff --git a/lzhamdecomp/lzham_platform.h b/lzhamdecomp/lzham_platform.h
+index 01704be..414501a 100644
+--- a/lzhamdecomp/lzham_platform.h
++++ b/lzhamdecomp/lzham_platform.h
+@@ -24,7 +24,7 @@ void lzham_fail(const char* pExp, const char* pFile, unsigned line);
+ #if defined(__GNUC__) && LZHAM_PLATFORM_PC
+ extern __inline__ __attribute__((__always_inline__,__gnu_inline__)) void lzham_yield_processor()
+ {
+-   __asm__ __volatile__("pause");
++      __asm__ volatile("yield");
+ }
+ #elif LZHAM_PLATFORM_X360
+ #define lzham_yield_processor() \
+diff --git a/lzhamdecomp/lzham_traits.h b/lzhamdecomp/lzham_traits.h
+index ea7214f..7021942 100644
+--- a/lzhamdecomp/lzham_traits.h
++++ b/lzhamdecomp/lzham_traits.h
+@@ -68,7 +68,7 @@ namespace lzham
+ #define LZHAM_DEFINE_BITWISE_COPYABLE(Q) template<> struct bitwise_copyable<Q> { enum { cFlag = true }; };
+ 
+ #if defined(__APPLE__) || defined(__NetBSD__)
+-   #define LZHAM_IS_POD(T) std::__is_pod<T>::__value
++#define LZHAM_IS_POD(T) __is_pod(T)
+ #else
+    #define LZHAM_IS_POD(T) __is_pod(T)
+ #endif
