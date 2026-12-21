@@ -1,0 +1,12 @@
+[ 18%] Built target ppmd
+[ 54%] Built target arym-rans
+[ 54%] Built target arym-color
+[ 54%] Built target arym-blend
+[ 54%] Built target arym-stripe
+[ 63%] Built target arym-fast
+[ 90%] Built target arym-rapid
+[ 90%] Built target arym-bands
+[ 90%] Built target arym-lift
+[ 95%] Building CXX object CMakeFiles/arym.dir/src/text/codec.cpp.o
+[100%] Linking CXX executable arym
+[100%] Built target arym

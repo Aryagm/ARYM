@@ -8,11 +8,12 @@ Run from the repository root with Python 3.9+.
 python3 benchmarks/audit.py
 ```
 
-This checks the [SHA-256 inventory](SHA256SUMS) of archived files, verifies the split by input hash, checks verification flags and unique trial IDs, and rebuilds all 13 text results and frontier memberships from the recorded rows. The manifest protects the published snapshot against changes. It was generated at release time and cannot independently authenticate events on the original machine.
+This checks the [SHA-256 inventory](SHA256SUMS) of archived files, verifies the split by input hash, checks verification flags and unique trial IDs, and rebuilds all 13 text and 19 image results and frontier memberships from the recorded rows. The manifest protects the published snapshot against changes. It was generated at release time and cannot independently authenticate events on the original machine.
 
 | Location | Contents |
 | --- | --- |
 | [raw/text](raw/text) | The 1,073-row single-file log, initial snapshot, command and input manifests, and separate batch and tuning records |
+| [raw/images-rerun](raw/images-rerun) | Release build, 45 complete passes with a verified decode on each image |
 | [raw/images](raw/images) | 14-image RGB8 per-file results, repeated timings and original binary and source checksums |
 | [raw/kodak](raw/kodak) | 24-image Kodak development runs |
 | [raw/development](raw/development) | Earlier experiments, including unsuccessful variants and parameter sweeps |
@@ -51,8 +52,34 @@ The new runner defaults to three rounds and verifies every decode. It runs ARYM 
 
 Sources are the [pinned Canterbury mirror](https://github.com/pfalcon/canterbury-corpus/tree/c380ef9dc1dc62691757fdfeebdc2f85710e1e46), [enwik8](https://mattmahoney.net/dc/textdata.html), [nativejson-benchmark](https://github.com/miloyip/nativejson-benchmark) and [Image Compression Benchmark RGB8](https://imagecompression.info/test_images/). Keep the image dataset's readme with the downloaded images. Respect each source's terms.
 
-## Image measurements are provisional
+## Original image measurements
 
 The 14-image test set contains 156,870,488 pixels and was reused across rounds. Kodak was used in development. The file-based test verified complete decoded PPM hashes. Timed encode repeats checked archive lengths. Reported MP/s divides total megapixels by median whole-set encoding seconds. Compression ratio uses three bytes per pixel and complete archives.
 
-The chart comparison requested three workers for JPEG XL and used three channel workers for ARYM rANS (`quad` in the logs), Lift, Color and Blend. Stripes and the higher-thread JPEG XL runs are separate. Rapid's source changed after the timed binary was frozen. Its current source should not be treated as that exact build. Gaming activity may have affected timings. Keep later runs separate from this record.
+The chart comparison requested three workers for JPEG XL and used three channel workers for ARYM rANS (`quad` in the logs), Lift, Color and Blend. Stripes and the higher-thread JPEG XL runs are separate. Rapid's source changed after the timed binary was frozen. Its current source should not be treated as that exact build. Gaming activity may have affected timings. The rerun below is separate from this record.
+
+## Image rerun
+
+The [rerun](raw/images-rerun) used commit `ffaff9f4ec85ae966806cbb9010abec26401356d` in Release mode on an M4 Max on AC power after the gaming workload stopped. The same 14 images were reused. This is a timing replication on a known benchmark. [Environment and executable hashes](raw/images-rerun/environment.txt) record libjxl 0.11.1, libwebp 1.6.0 and ImageMagick 7.1.2-12. The [runner](reference/sprint.py) checks the SHA-256 of each input and each decoded PPM, including its header. Files ran one at a time with startup and I/O timed and hashing excluded.
+
+The first pass has no suffix. Passes two and three use `-2` and `-3`. The [run order](reference/images/run.sh) varies across passes. All eight ARYM modes, JPEG XL efforts 1–3 with three workers and efforts 2–3 with 18 requested threads have three passes. JPEG XL efforts 4–7, WebP m1 multithreaded and single-thread PNG24 quality 95 have one each. No observations were discarded. Divide 156.870488 megapixels by the median complete-pass wall time for each direction. Ratio uses 470,611,464 raw RGB bytes divided by total archive bytes. Files were compressed separately.
+
+The [summary](derived/images/summary.csv) scores the full field and a separate three-worker comparison. The latter includes Color, Blend, Lift, Fast, Rapid, rANS (named quad in raw logs) and JPEG XL e1–e7. Stripes and Bands can use up to 18 tasks. A setting is on the frontier if no other tested setting matches or improves both encoding speed and ratio while strictly improving one. Small differences may be timing noise. The [chart](../docs/images.png) shows all seven three-worker baselines and the three ARYM points that extend their frontier.
+
+To repeat all 45 passes on macOS after the release build, with the external codecs installed, run from the repository root in a fresh output directory.
+
+```sh
+set -e
+python3 benchmarks/fetch.py images data/images
+mkdir -p runs
+work=$(mktemp -d runs/image-suite.XXXXXX)
+mkdir "$work/results"
+cp benchmarks/reference/images/inputs.sha256 "$work/"
+cp benchmarks/reference/sprint.py benchmarks/reference/images/run.sh benchmarks/raw/images-rerun/hashes.txt "$work/results/"
+for f in data/images/*.ppm; do ln -s "$PWD/$f" "$work/results/"; done
+for m in fast color blend stripe bands rapid lift; do cp "build/arym-$m" "$work/results/$m"; done
+cp build/arym-rans "$work/results/quad"
+(cd "$work/results" && sh run.sh > timings.log)
+```
+
+To regenerate the published figures from the audited tables, install `rsvg-convert` and run `python3 benchmarks/text_frontier.py` and `python3 benchmarks/image_frontier.py`. Font rendering may vary.

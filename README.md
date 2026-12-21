@@ -4,7 +4,7 @@ Experimental lossless compression for text-heavy files and RGB images, by Arya M
 
 ARYM explores how much compression you give up when you split a file across cores. Dense keeps one evolving model. Shared gives each worker a copy of the same partially trained model. Turbo lets workers start independently.
 
-[Build and try it](#quick-start) · [Inspect the logs](benchmarks/raw) · [Reproduce the analysis](benchmarks/README.md) · [Source](src)
+[Text results](#text-results) · [Image results](#images) · [Diagrams](docs/README.md) · [Build and try it](#quick-start) · [Inspect the logs](benchmarks/raw) · [Reproduce the analysis](benchmarks/README.md) · [Source](src)
 
 ## Quick start
 
@@ -68,7 +68,13 @@ cmp input.ppm build/restored.ppm
 
 Use canonical RGB8 PPM with the exact header `P6\nWIDTH HEIGHT\n255\n` and packed RGB bytes. Use the same image executable in both directions. Other builds include Color, Blend, Lift, Fast, Bands and Rapid.
 
-**Image timing is provisional.** Gaming benchmarks were running during some measurements. The [original logs](benchmarks/raw/images) remain available for inspection. A controlled timing rerun is pending.
+![Measured three-worker image compression ratios and encoding speeds](docs/images.png)
+
+On the 14 RGB8 images of the New Image Compression Test Set, ARYM rANS encoded at **55.6 MP/s** versus **31.5 MP/s** for JPEG XL effort 3. Both used three workers on an Apple M4 Max. The ARYM archives totaled 199,532,085 bytes versus 201,436,764 bytes for JPEG XL, a 0.95% reduction. JPEG XL effort 7 produced the smallest archives overall.
+
+The chart shows all seven tested three-worker JPEG XL efforts and the three ARYM variants on the measured frontier. Shading connects measured points. It does not indicate performance at untested settings. Image speed covers encoding only. Text speed covers the full round trip.
+
+[All 19 settings](benchmarks/derived/images/summary.csv) · [45 passes](benchmarks/derived/images/rounds.csv) · [630 verified round trips](benchmarks/raw/images-rerun) · [Protocol and earlier runs](benchmarks/README.md#image-rerun)
 
 ## License and credits
 

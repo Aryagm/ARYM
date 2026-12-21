@@ -1,8 +1,9 @@
-"""Verify immutable logs, then reconstruct the text frontier without any codecs."""
+"""Verify immutable logs, then reconstruct the text and image frontiers without any codecs."""
 import csv
 import hashlib
 import json
 import math
+import runpy
 from pathlib import Path
 from statistics import geometric_mean, median
 
@@ -69,3 +70,5 @@ for r in expected:
           str(front) == r["combined_frontier"], k)
     print(f"{k:12} {x:8.3f} MB/s   {y:.4f}x  {'frontier' if front else ''}")
 print(f"Verified {len(paths)} log files, {len(runs)} text observations and {len(scores)} scores.")
+
+runpy.run_path(str(root / "audit_images.py"))

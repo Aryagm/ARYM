@@ -1,0 +1,28 @@
+Mon Dec 21 00:49:55 UTC 2026
+ProductName:		macOS
+ProductVersion:		27.0.1
+BuildVersion:		26A434
+Apple M4 Max
+14
+cjxl v0.11.1 0.11.1 [NEON_BF16,NEON]
+Copyright (c) the JPEG XL Project
+djxl v0.11.1 0.11.1 [NEON_BF16,NEON]
+Copyright (c) the JPEG XL Project
+Version: ImageMagick 7.1.2-12 Q16-HDRI aarch64 23490 https://imagemagick.org
+Copyright: (C) 1999 ImageMagick Studio LLC
+License: https://imagemagick.org/script/license.php
+Features: Cipher DPC HDRI Modules OpenMP 
+Delegates (built-in): bzlib cairo fontconfig freetype heic jng jp2 jpeg jxl lcms lqr ltdl lzma openexr png raw rsvg tiff uhdr webp xml zip zlib zstd
+Compiler: clang (17.0.0)
+1.6.0
+libsharpyuv: 0.4.2
+1.6.0
+ffaff9f4ec85ae966806cbb9010abec26401356d
+3bdd280879099e775c67153c1b66a0f4881ec73ba2d65e78bcca1e27054ae6c5  fast
+e81cd59fb9797938a88b4fc979c3e3aac8f7e54e5efc443751a827463f8208f4  color
+0b85d65f7b6a3e0018abf492173c5c30515f36e7ad355c9fa4a4ece16d41096b  blend
+9bb2e5bda13db250fb5acc64339d1fd933f612a77f41f6dfb44e6d8d1dd56132  stripe
+538b0326114b9c7f7e44c39ff960d4f7b7161e97df4cf7821dcc42d6ed589b6b  bands
+692a1498f15c1ed9251ceb9c484c77d3cd3594bc493793a3b4b67a6c4c51e5b9  rapid
+593233881b2e79022b75bdcd0f3eacac06c057e02331a101c7a986419fd144d1  lift
+ca5acc808cc0f35c0c2e07d5621e0559cdb0afbb53345ee623c6bc69e98b252b  quad
