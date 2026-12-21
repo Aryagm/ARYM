@@ -22,6 +22,8 @@ build/arym d build/demo.arym build/restored.md
 cmp README.md build/restored.md
 ```
 
+The original machine used the macOS 26.5 SDK. If the default SDK fails to link, pass `-DCMAKE_OSX_SYSROOT=/path/to/MacOSX26.5.sdk` to the CMake configuration step with the path to your installed SDK.
+
 Choose `dense`, `shared` or `turbo` to encode. The decoder reads the mode from the archive. Small files can fall back to one stream. To see parallel operation, try a book larger than 3 MB.
 
 **Research software.** Use trusted inputs, fresh destination paths and a backup. Outputs can overwrite files. The formats are experimental, and compatibility across builds is untested. The text CLI reads the entire input into memory and accepts up to 128 MiB for encoding. Keep the matching decoder.
